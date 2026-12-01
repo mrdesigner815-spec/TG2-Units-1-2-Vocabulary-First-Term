@@ -1,0 +1,3384 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a1544">
+<title>Ajyal Al-Mawaheb Schools — Units 1 &amp; 2 Vocabulary Bank (3D Illustrated) (Grade 5)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0a1544;
+  --navy-mid: #162466;
+  --navy-soft: #eef2ff;
+  --crimson: #c2300a;
+  --crimson-bright: #eb3c0b;
+  --emerald: #039a79;
+  --emerald-dark: #065f46;
+  --emerald-bg: #ecfdf5;
+  --gold: #f4c300;
+  --gold-chip: #fef08a;
+  --gold-border: #eab308;
+  --amber-bg: #fffbeb;
+  --amber-border: #f59e0b;
+  --amber-text: #92400e;
+  --red-bg: #fef2f2;
+  --red-border: #ef4444;
+  --red-text: #991b1b;
+  --ink: #0f172a;
+  --sec: #475569;
+  --muted: #64748b;
+  --line: #cbd5e1;
+  --line-soft: #e2e8f0;
+  --tint: #f1f5f9;
+  --paper: #ffffff;
+  --desk: #e9eef6;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 7px;
+  --shadow-sheet: 0 10px 35px rgba(10, 21, 68, 0.09), 0 2px 8px rgba(10, 21, 68, 0.05);
+  --shadow-card: 0 2px 8px rgba(10, 21, 68, 0.05);
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--desk);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+/* ===== CONFETTI CANVAS ===== */
+#fxCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ===== FLOATING MOTIVATIONAL TOAST ===== */
+#motToast {
+  position: fixed;
+  top: 150px;
+  bottom: auto;
+  right: 20px;
+  max-width: min(400px, calc(100vw - 32px));
+  background: var(--navy);
+  color: #fff;
+  border-radius: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 14px 34px rgba(10, 21, 68, 0.32);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 9500;
+  pointer-events: none;
+  transform: translateX(130%);
+  opacity: 0;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+  border-left: 5px solid var(--gold);
+}
+#motToast.show { transform: translateX(0); opacity: 1; }
+#motToast.toast-ok { border-left-color: var(--emerald); background: linear-gradient(135deg, #064e3b, #0a1544); }
+#motToast.toast-retry { border-left-color: var(--gold); background: linear-gradient(135deg, #1e293b, #0a1544); }
+#motToast.toast-reveal { border-left-color: var(--crimson-bright); background: linear-gradient(135deg, #3b1820, #0a1544); }
+#motToast img.toast-gif { width: 46px; height: 46px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #fff; }
+#motToast .toast-emoji { font-size: 28px; line-height: 1; flex-shrink: 0; }
+#motToast .toast-body { flex: 1; min-width: 0; }
+#motToast .toast-title { font-weight: 800; font-size: 14px; color: #fef08a; margin-bottom: 2px; }
+#motToast .toast-msg { font-size: 13px; line-height: 1.35; color: #f8fafc; }
+
+/* ===== STICKY TOP COMMAND BAR ===== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(10, 21, 68, 0.97);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 4px 16px rgba(10, 21, 68, 0.2);
+}
+.topbar-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.tb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.tb-brand img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 7px;
+  padding: 2px;
+  filter: none !important;
+}
+.tb-progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 135px;
+}
+.tb-progress-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.tb-progress-track {
+  width: 160px;
+  height: 7px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.tb-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--emerald), #34d399, var(--gold));
+  border-radius: 99px;
+  transition: width 0.35s ease;
+}
+.tb-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.stat-pill {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 99px;
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.stat-pill.xp { color: #fef08a; }
+.stat-pill.streak { color: #fdba74; }
+.tb-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.tb-btn {
+  background: rgba(255,255,255,0.13);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.18s, transform 0.12s;
+  min-height: 36px;
+}
+.tb-btn:hover { background: rgba(255,255,255,0.24); }
+.tb-btn:active { transform: scale(0.97); }
+.tb-btn.primary-report {
+  background: var(--emerald);
+  border-color: #34d399;
+  color: #fff;
+}
+.tb-btn.primary-report:hover { background: #059669; }
+.tb-btn.ai-active {
+  background: #312e81;
+  border-color: #818cf8;
+  color: #e0e7ff;
+}
+.tb-select {
+  background: rgba(255,255,255,0.14);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-family: inherit;
+  min-height: 36px;
+  max-width: min(210px, 46vw);
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.tb-select option { color: var(--navy); background: #fff; }
+
+/* ===== MAIN WORKSHEET PAPER CONTAINER ===== */
+.sheet-wrap {
+  max-width: 920px;
+  margin: 18px auto 48px;
+  padding: 0 12px;
+}
+.paper-sheet {
+  background: var(--paper);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sheet);
+  padding: 28px 34px 38px;
+  border: 1px solid #dbe3ef;
+}
+
+/* ===== OFFICIAL AJYAL SCHOOL HEADER ===== */
+.school-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 14px;
+}
+.school-logo {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: none !important;
+}
+.school-titles {
+  flex: 1;
+  min-width: 0;
+}
+.school-name {
+  font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.2;
+  margin: 0 0 3px;
+}
+.exam-main-title {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 0 0 4px;
+}
+.exam-sub-meta {
+  font-size: 13.5px;
+  color: var(--sec);
+  margin: 0;
+}
+
+/* 4-Color Institutional Bar */
+.quad-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 5px;
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 4px 0 16px;
+}
+.quad-bar span:nth-child(1) { background: var(--navy); }
+.quad-bar span:nth-child(2) { background: var(--crimson-bright); }
+.quad-bar span:nth-child(3) { background: var(--emerald); }
+.quad-bar span:nth-child(4) { background: var(--gold); }
+
+/* Student Info Strip */
+.student-strip {
+  background: #f1f5fa;
+  border: 1px solid #d5dfec;
+  border-radius: 11px;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 0.9fr 1.2fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.st-field {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+.st-field label {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--navy);
+  white-space: nowrap;
+}
+.st-field input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  border-bottom: 1.5px solid var(--navy);
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px; /* Prevents iOS Safari zoom */
+  font-weight: 600;
+  color: var(--navy);
+  padding: 2px 4px;
+  outline: none;
+}
+.st-field input:focus {
+  border-bottom-color: var(--emerald);
+  background: rgba(255,255,255,0.65);
+}
+
+/* Mode Toolbar / Filter Notice */
+.mode-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #f8fafc;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  padding: 9px 13px;
+  margin-bottom: 22px;
+}
+.mode-tabs { display: none; }
+.filter-banner {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fffbeb;
+  border: 1.5px solid #f59e0b;
+  color: #92400e;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.filter-banner.active { display: flex; }
+
+/* ===== QUESTION SECTION BLOCK ===== */
+.q-section {
+  padding: 8px 0 0;
+  border-bottom: none;
+  scroll-margin-top: var(--bar-h, 105px);
+}
+.q-section.hidden-by-mode { display: none !important; }
+
+.qhead {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.qbadge {
+  flex: 0 0 auto;
+  min-width: 50px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: var(--navy);
+  border: 1.8px solid var(--navy);
+  font-weight: 800;
+  font-size: 14.5px;
+  border-radius: 7px;
+  padding: 0 9px;
+  margin-top: 2px;
+  letter-spacing: 0.3px;
+}
+.qins-wrap {
+  flex: 1;
+  min-width: 0;
+}
+.qins-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.qins {
+  font-weight: 800;
+  font-size: 16.5px;
+  color: var(--navy);
+  line-height: 1.38;
+}
+.qnote {
+  font-size: 14px;
+  color: var(--sec);
+  margin: 4px 0 12px 62px;
+  line-height: 1.4;
+}
+
+/* Audio Listen Button */
+.listen-btn {
+  flex: 0 0 auto;
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1.5px solid #99f6e4;
+  border-radius: 99px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.18s ease;
+  min-height: 34px;
+  white-space: nowrap;
+}
+.listen-btn:hover { background: #ccfbf1; border-color: #2dd4bf; }
+.listen-btn.playing {
+  background: var(--emerald);
+  color: #fff;
+  border-color: var(--emerald-dark);
+  box-shadow: 0 0 0 3px rgba(3, 154, 121, 0.22);
+}
+.eq-bars {
+  display: none;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+.listen-btn.playing .eq-bars { display: inline-flex; }
+.eq-bars i {
+  width: 2.5px;
+  background: currentColor;
+  border-radius: 2px;
+  animation: eqBounce 0.55s infinite ease-in-out alternate;
+}
+.eq-bars i:nth-child(1) { height: 5px; animation-delay: 0s; }
+.eq-bars i:nth-child(2) { height: 11px; animation-delay: 0.15s; }
+.eq-bars i:nth-child(3) { height: 7px; animation-delay: 0.3s; }
+@keyframes eqBounce {
+  from { height: 3px; }
+  to { height: 12px; }
+}
+
+/* ===== COLLAPSIBLE READING PASSAGE BOX ===== */
+.passage-card {
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-left: 5px solid var(--navy);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 0 0 14px 0;
+}
+.passage-card summary {
+  cursor: pointer;
+  list-style-position: inside;
+  padding: 6px 4px;
+  font-weight: 800;
+  color: var(--navy);
+}
+.passage-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 8px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #cbd5e1;
+}
+.passage-title {
+  font-weight: 800;
+  font-size: 15.5px;
+  color: var(--navy);
+}
+.passage-body {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #1e293b;
+  white-space: pre-line;
+  max-height: 34vh;
+  overflow-y: auto;
+}
+
+/* ===== WORD BANK BOX ===== */
+.wordbank-box {
+  border: 1.6px dashed var(--navy);
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 12px 16px;
+  text-align: center;
+  margin: 0 0 14px 0;
+}
+.wordbank-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.wordbank-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.wb-chip {
+  background: #fff;
+  color: #000;
+  border: 2.2px solid #111827;
+  border-radius: 99px;
+  padding: 7px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  min-height: 40px;
+}
+.wb-chip:hover { background: var(--navy-soft); transform: translateY(-1px); }
+.wb-chip.selected {
+  background: var(--gold-chip);
+  border-color: var(--gold-border);
+  color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.3);
+}
+.wb-chip.used {
+  opacity: 0.42;
+  text-decoration: line-through;
+}
+
+/* ===== INTERACTIVE ITEM CARD (UNIFORM SCREEN-FITTED SIZE) ===== */
+.item-card {
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 15px 16px;
+  margin-bottom: 0;
+  transition: border-color 0.22s, box-shadow 0.22s, background-color 0.22s;
+  position: relative;
+}
+#questionsContainer .item-card {
+  height: var(--card-h, 440px);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: auto;
+  margin-bottom: 0;
+}
+#questionsContainer .item-card > * { flex-shrink: 0; }
+#questionsContainer .item-card .passage-card,
+#questionsContainer .item-card .wordbank-box { margin-top: 0; }
+.item-card.hidden-by-mode { display: none !important; }
+.item-card:hover { border-color: #cbd5e1; box-shadow: var(--shadow-card); }
+.item-card.state-correct {
+  border-color: var(--emerald);
+  background: linear-gradient(to bottom, #f0fdf9, #ffffff);
+  box-shadow: 0 3px 12px rgba(3, 154, 121, 0.1);
+}
+.item-card.state-revealed {
+  border-color: #f59e0b;
+  background: linear-gradient(to bottom, #fffdf5, #ffffff);
+}
+.item-card.shake { animation: cardShake 0.38s ease; }
+@keyframes cardShake {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(-6px); }
+  45% { transform: translateX(6px); }
+  70% { transform: translateX(-4px); }
+}
+
+.item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.item-stem-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+}
+.item-num {
+  font-weight: 800;
+  color: var(--navy);
+  min-width: 24px;
+  font-size: 15.5px;
+}
+.item-stem {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.55;
+  flex: 1;
+}
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* Attempt Dots & Hint Button */
+.attempt-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 99px;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--sec);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--emerald);
+  display: inline-block;
+}
+.dot.used { background: #cbd5e1; }
+.dot.mastered { background: var(--emerald); }
+.dot.failed { background: var(--crimson-bright); }
+
+.hint-btn {
+  background: #fffbeb;
+  color: #b45309;
+  border: 1.5px solid #fcd34d;
+  border-radius: 99px;
+  padding: 5px 11px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 34px;
+  transition: all 0.16s;
+}
+.hint-btn:hover { background: #fef3c7; border-color: #f59e0b; }
+.hint-btn:disabled { opacity: 0.45; cursor: default; }
+
+/* ===== MCQ OPTIONS (PURE BLACK TEXT + BOLD DARK BORDERS) ===== */
+.opts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 14px;
+  margin-top: 8px;
+  padding-left: 28px;
+}
+.opt-btn, .opt-btn:disabled {
+  text-align: left;
+  background: #fff;
+  border: 2.8px solid #111827;
+  border-radius: 11px;
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.4;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-height: 48px;
+  transition: all 0.16s ease;
+}
+.opt-btn:hover:not(:disabled) {
+  border-color: var(--navy);
+  background: #f8fafc;
+  transform: translateY(-1px);
+}
+.opt-btn .opt-let {
+  font-weight: 800;
+  color: #000;
+  min-width: 20px;
+}
+.opt-btn.opt-wrong {
+  background: var(--red-bg);
+  border-color: var(--red-border);
+  color: #000;
+  text-decoration: line-through;
+  opacity: 0.72;
+}
+.opt-btn.opt-wrong .opt-let { color: #000; }
+.opt-btn.opt-correct {
+  background: var(--emerald-bg) !important;
+  border: 2.8px solid var(--emerald) !important;
+  color: var(--emerald-dark) !important;
+  box-shadow: 0 0 0 3px rgba(3, 154, 121, 0.16);
+}
+.opt-btn.opt-correct .opt-let { color: var(--emerald-dark) !important; }
+.opt-btn:disabled { cursor: default; }
+
+/* ===== TRUE / FALSE BRACKET ROW ===== */
+.tf-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.tf-bracket-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+  border: 1.6px dashed var(--navy);
+  border-radius: 9px;
+  padding: 5px 10px;
+  font-weight: 800;
+  color: var(--navy);
+}
+.tf-choice {
+  border: 2.8px solid #111827;
+  background: #fff;
+  color: #000;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 7px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  min-height: 40px;
+  transition: all 0.15s;
+}
+.tf-choice:hover:not(:disabled) { border-color: var(--navy); background: var(--navy-soft); }
+.tf-choice.tf-correct {
+  background: var(--emerald);
+  color: #fff;
+  border-color: var(--emerald-dark);
+}
+.tf-choice.tf-wrong {
+  background: var(--red-bg);
+  color: #000;
+  border-color: var(--red-border);
+}
+
+/* ===== 3-COLUMN MATCHING TABLE ===== */
+.match-table-wrap { overflow-x: auto; margin-top: 8px; }
+.match-table { width: 100%; border-collapse: collapse; font-size: 14.8px; }
+.match-table thead th {
+  background: #eef2f8;
+  color: var(--navy);
+  font-weight: 800;
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--navy);
+  text-align: left;
+}
+.match-table thead th.mid-col { text-align: center; width: 150px; }
+.match-table tbody td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: middle;
+}
+.match-bracket-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.match-bracket {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: #f8fafc;
+  border: 2.5px solid #111827;
+  border-radius: 8px;
+  padding: 5px 8px;
+  min-width: 112px;
+}
+.match-bracket.locked-ok {
+  background: var(--emerald-bg);
+  border: 2.8px solid var(--emerald);
+  color: var(--emerald-dark);
+}
+.match-bracket.locked-wrong {
+  background: var(--red-bg);
+  border-color: var(--red-border);
+}
+.match-select {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  color: #000;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  min-height: 34px;
+  padding: 2px 6px;
+}
+.match-right-item {
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 7px;
+  transition: background 0.15s;
+}
+.match-right-item:hover { background: #f1f5f9; }
+.match-let { font-weight: 800; color: var(--navy); margin-right: 6px; }
+
+/* ===== INLINE BRACKET BLANKS ===== */
+.fill-prose {
+  font-size: 16px;
+  line-height: 2.15;
+  color: var(--ink);
+  padding-left: 10px;
+}
+.bracket-slot {
+  display: inline-flex;
+  align-items: center;
+  background: #f8fafc;
+  border: 2.5px solid #111827;
+  border-radius: 8px;
+  padding: 2px 8px;
+  margin: 2px 4px;
+  vertical-align: baseline;
+}
+.bracket-slot.slot-active {
+  background: #fef9c3;
+  border-color: var(--gold-border);
+  box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.25);
+}
+.bracket-slot.slot-ok {
+  background: var(--emerald-bg);
+  border: 2.8px solid var(--emerald);
+}
+.bracket-slot.slot-err {
+  background: var(--red-bg);
+  border-color: var(--red-border);
+}
+.bracket-sym {
+  font-weight: 800;
+  color: var(--navy);
+  font-size: 16px;
+  user-select: none;
+}
+.bracket-input {
+  border: none;
+  border-bottom: 1.5px solid var(--navy);
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px; /* Prevents iOS zoom */
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  padding: 2px 6px;
+  margin: 0 4px;
+  outline: none;
+  min-width: 110px;
+}
+.bracket-input.char-input {
+  min-width: 44px;
+  width: 48px;
+  font-size: 18px;
+  text-transform: lowercase;
+}
+.bracket-input.wide-input {
+  min-width: min(360px, 68vw);
+  text-align: left;
+}
+.bracket-slot.slot-ok .bracket-input {
+  color: var(--emerald-dark);
+  border-bottom-color: transparent;
+}
+
+/* Illustrated Orthography Row */
+.ortho-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-left: 24px;
+}
+.ortho-word-display {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--navy);
+}
+.ortho-img {
+  width: 112px;
+  height: 84px;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid var(--line-soft);
+  background: #fff;
+  padding: 4px;
+}
+.letter-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-left: 24px;
+}
+.letter-tile {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 2.5px solid #111827;
+  background: #f8fafc;
+  color: #000;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.letter-tile:hover { background: var(--navy-soft); border-color: var(--navy); }
+
+/* ===== REARRANGE SENTENCE BUILDERS ===== */
+.rearrange-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid var(--line-soft);
+  margin: 8px 0 10px 24px;
+}
+.chunk-chip {
+  background: #fff;
+  color: #000;
+  border: 2.5px solid #111827;
+  border-radius: 8px;
+  padding: 8px 13px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 42px;
+  transition: all 0.15s ease;
+}
+.chunk-chip:hover:not(:disabled) { border-color: var(--navy); transform: translateY(-1px); }
+.chunk-chip.start-word-chip {
+  background: var(--gold-chip) !important;
+  color: var(--navy) !important;
+  border: 2.5px solid var(--gold-border) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.chunk-chip.placed { opacity: 0.32; pointer-events: none; }
+.rearrange-answer-line {
+  min-height: 52px;
+  border: 2.5px solid #111827;
+  background: #fcfdff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 0 0 10px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.rearrange-placeholder { color: var(--muted); font-size: 14px; font-style: italic; }
+.placed-chip {
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 6px 11px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.placed-chip.start-placed {
+  background: var(--gold-chip);
+  color: var(--navy);
+  border: 1.5px solid var(--gold-border);
+}
+
+/* Action Row */
+.card-action-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding-left: 24px;
+}
+.check-btn {
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  padding: 9px 18px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.16s, transform 0.12s;
+}
+.check-btn:hover:not(:disabled) { background: var(--navy-mid); }
+.check-btn:disabled { opacity: 0.45; cursor: default; }
+.clear-btn {
+  background: #f1f5f9;
+  color: var(--sec);
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 8px 13px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 42px;
+}
+
+/* ===== HINT & EXPLANATION DRAWERS ===== */
+.hint-drawer {
+  display: none;
+  margin: 10px 0 4px 24px;
+  background: var(--amber-bg);
+  border: 1.5px solid var(--amber-border);
+  border-left: 5px solid var(--amber-border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: var(--amber-text);
+  font-size: 14px;
+  line-height: 1.48;
+}
+.hint-drawer.open { display: block; animation: fadeSlide 0.25s ease; }
+.hint-drawer strong { color: #78350f; }
+
+.explain-drawer {
+  display: none;
+  margin: 10px 0 2px 24px;
+  background: var(--emerald-bg);
+  border: 1.5px solid var(--emerald);
+  border-left: 5px solid var(--emerald);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: var(--emerald-dark);
+  font-size: 14.2px;
+  line-height: 1.5;
+}
+.explain-drawer.open { display: block; animation: fadeSlide 0.25s ease; }
+.explain-drawer.revealed-mode { background: #f0fdf4; border-color: var(--emerald); }
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== ONE-QUESTION-PER-SCREEN STEPPER FOOTER & NEXT ARROW ===== */
+.stepper-nav {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: 2px solid var(--line-soft);
+}
+.stepper-nav.active { display: flex; }
+.stepper-nav .next-arrow-btn {
+  min-height: 50px;
+  padding: 10px 26px;
+  font-size: 17px;
+  gap: 10px;
+}
+.next-arrow-btn svg { width: 26px; height: 26px; flex: 0 0 auto; }
+
+body:not(.report-open) #skillsRoadmapSection,
+body:not(.report-open) #diagnosticReportSection { display: none; }
+body.report-open #questionsContainer,
+body.report-open #stepperNav,
+body.report-open .student-strip,
+body.report-open .mode-toolbar { display: none !important; }
+body.past-first:not(.report-open) .student-strip,
+body.past-first:not(.report-open) .mode-toolbar { display: none; }
+#backToQuizBtn { display: none; margin: 8px 0; }
+body.report-open #backToQuizBtn { display: inline-flex; }
+
+/* ===== LIVE SKILLS ROADMAP ===== */
+.smap-header-banner {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  text-align: center;
+  padding: 12px 16px;
+  border-radius: 12px 12px 0 0;
+}
+.smap-table-wrap {
+  overflow-x: auto;
+  border: 1.5px solid var(--navy);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+}
+.smap-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.smap-table th {
+  background: #eef2f8;
+  color: var(--navy);
+  font-weight: 800;
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1.5px solid #cbd5e1;
+}
+.smap-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: middle;
+}
+.badge-mastered {
+  background: #dcfce7; color: #166534; border: 1px solid #86efac;
+  padding: 3px 9px; border-radius: 99px; font-weight: 800; font-size: 11.5px; white-space: nowrap;
+}
+.badge-developing {
+  background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd;
+  padding: 3px 9px; border-radius: 99px; font-weight: 800; font-size: 11.5px; white-space: nowrap;
+}
+.badge-notmastered {
+  background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5;
+  padding: 3px 9px; border-radius: 99px; font-weight: 800; font-size: 11.5px; white-space: nowrap;
+}
+.badge-pending {
+  background: #f1f5f9; color: #64748b; border: 1px solid #cbd5e1;
+  padding: 3px 9px; border-radius: 99px; font-weight: 700; font-size: 11.5px; white-space: nowrap;
+}
+
+/* ===== FINAL ENGLISH DIAGNOSTIC & MASTERY REPORT ===== */
+#diagnosticReportSection {
+  margin-top: 26px;
+  scroll-margin-top: 105px;
+  background: #ffffff;
+  border: 2.5px solid var(--navy);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(10, 21, 68, 0.12);
+}
+.rep-hero {
+  background: linear-gradient(135deg, #0a1544 0%, #162466 100%);
+  color: #fff;
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-bottom: 4px solid var(--crimson-bright);
+}
+.rep-hero-left { display: flex; align-items: center; gap: 14px; }
+.rep-hero-left img {
+  width: 60px; height: 60px; background: #fff; border-radius: 12px;
+  padding: 4px; object-fit: contain; filter: none !important;
+}
+.rep-hero-title { font-size: 20px; font-weight: 800; margin: 0 0 3px; }
+.rep-hero-sub { font-size: 13px; color: #cbd5e1; margin: 0; }
+.rep-verdict-pill {
+  padding: 10px 18px; border-radius: 12px; font-weight: 800; font-size: 15px;
+  text-align: center; border: 2px solid rgba(255,255,255,0.35);
+}
+.verdict-mastered { background: #065f46; color: #ecfdf5; border-color: #34d399; }
+.verdict-developing { background: #1e40af; color: #eff6ff; border-color: #93c5fd; }
+.verdict-notmastered { background: #991b1b; color: #fef2f2; border-color: #fca5a5; }
+.rep-body { padding: 22px 26px 28px; }
+.rep-kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 22px; }
+.rep-kpi {
+  background: #f8fafc; border: 1.5px solid #dbe3ef; border-radius: 12px;
+  padding: 13px 14px; text-align: center;
+}
+.rep-kpi-val { font-size: 24px; font-weight: 800; color: var(--navy); }
+.rep-kpi-lab { font-size: 12px; font-weight: 700; color: var(--sec); margin-top: 2px; }
+.rep-domain-bars {
+  background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px;
+  padding: 16px 18px; margin-bottom: 22px;
+}
+.rep-sec-title {
+  font-size: 16px; font-weight: 800; color: var(--navy); margin: 0 0 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.domain-row {
+  display: grid; grid-template-columns: 210px 1fr 120px; align-items: center;
+  gap: 12px; margin-bottom: 10px;
+}
+.domain-name { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+.domain-track { height: 12px; background: #e2e8f0; border-radius: 99px; overflow: hidden; }
+.domain-fill { height: 100%; border-radius: 99px; transition: width 0.4s ease; }
+.domain-grade { font-size: 12.5px; font-weight: 800; text-align: right; }
+.rep-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+.rep-panel { border-radius: 12px; padding: 16px 18px; border: 1.5px solid; }
+.rep-panel.strengths { background: #f0fdf4; border-color: #86efac; }
+.rep-panel.weaknesses { background: #fef2f2; border-color: #fca5a5; }
+.rep-panel h4 { margin: 0 0 10px; font-size: 15px; font-weight: 800; }
+.rep-panel.strengths h4 { color: #166534; }
+.rep-panel.weaknesses h4 { color: #991b1b; }
+.rep-list { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.55; }
+.rep-list li { margin-bottom: 7px; }
+.rep-action-plan {
+  background: #eff6ff; border: 1.8px solid #93c5fd; border-left: 6px solid #1d4ed8;
+  border-radius: 12px; padding: 16px 20px; margin-bottom: 22px;
+}
+.rep-action-plan h4 { margin: 0 0 10px; color: #1e3a8a; font-size: 15.5px; font-weight: 800; }
+.rep-actions-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 20px; }
+
+/* ===== GOOGLE AI STUDIO MODAL ===== */
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(10, 21, 68, 0.6); backdrop-filter: blur(4px);
+  display: none; align-items: center; justify-content: center; padding: 16px; z-index: 9800;
+}
+.modal-backdrop.open { display: flex; }
+.modal-card {
+  background: #fff; border-radius: 16px; max-width: 500px; width: 100%; padding: 22px 24px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.28); border-top: 5px solid var(--navy);
+}
+.modal-card h3 { margin: 0 0 8px; color: var(--navy); font-size: 18px; }
+.modal-card p { font-size: 13.5px; color: var(--sec); margin: 0 0 14px; }
+.modal-field { margin-bottom: 12px; }
+.modal-field label { display: block; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.modal-field input, .modal-field select {
+  width: 100%; padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 8px;
+  font-family: inherit; font-size: 15px;
+}
+
+/* ===== RESPONSIVE BREAKPOINTS (PHONES & IPADS) ===== */
+@media (max-width: 768px) {
+  .sheet-wrap { padding: 0 8px; margin-top: 12px; }
+  .paper-sheet { padding: 16px 12px 26px; border-radius: 12px; overflow-x: hidden; }
+  .item-card { padding: 13px 11px; max-width: 100%; overflow-x: hidden; }
+  #questionsContainer .item-card { overflow-x: hidden; }
+  .item-top { flex-direction: column; gap: 8px; }
+  .item-controls { width: 100%; justify-content: flex-start; }
+  .school-header { gap: 12px; }
+  .school-logo { width: 56px; height: 56px; }
+  .school-name { font-size: 18px; }
+  .exam-main-title { font-size: 13.5px; }
+  .student-strip { grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 12px; }
+  .st-field:first-child { grid-column: 1 / -1; }
+  .qins-top { flex-direction: column; gap: 6px; }
+  .qnote { margin-left: 0; margin-top: 6px; }
+  .opts-grid { grid-template-columns: 1fr; padding-left: 0; }
+  .match-table { font-size: 13px; }
+  .match-table thead th, .match-table tbody td { padding: 8px 6px; }
+  .match-table thead th.mid-col { width: 88px; }
+  .match-bracket { min-width: 74px; padding: 3px 5px; }
+  .bracket-input.wide-input { min-width: 180px; width: 100%; max-width: 62vw; }
+  .rearrange-bank, .rearrange-answer-line, .card-action-bar, .hint-drawer, .explain-drawer, .ortho-row, .letter-tiles {
+    margin-left: 0; padding-left: 0;
+  }
+  .stepper-nav .next-arrow-btn { padding: 10px 18px; }
+  .rep-hero { padding: 16px 14px; }
+  .rep-body { padding: 16px 12px 22px; }
+  .rep-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .rep-two-col { grid-template-columns: 1fr; }
+  .domain-row { grid-template-columns: 1fr; gap: 4px; }
+  .domain-grade { text-align: left; }
+}
+
+@media print {
+  body { background: #fff; }
+  .topbar, .mode-toolbar, #motToast, #fxCanvas, .rep-actions-bar, #stepperNav, #backToQuizBtn { display: none !important; }
+  .sheet-wrap { max-width: 100%; margin: 0; padding: 0; }
+  .paper-sheet { box-shadow: none; border: none; padding: 0; }
+  #questionsContainer .item-card { height: auto; overflow: visible; }
+  .passage-card .passage-body { max-height: none; }
+  .q-section.hide-on-print { display: none !important; }
+  #diagnosticReportSection { border: 1.5px solid var(--navy); box-shadow: none; break-inside: avoid; }
+}
+
+/* ===== 3D VOCABULARY ENHANCEMENTS (Strictly Preserving Ajyal Design Tokens) ===== */
+.vocab-stem-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+.vocab-3d-thumb {
+  width: 78px;
+  height: 78px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 14px;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(10, 21, 68, 0.08);
+}
+.ortho-img {
+  width: 96px !important;
+  height: 96px !important;
+  border: 2px solid #cbd5e1 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 12px rgba(10, 21, 68, 0.08);
+}
+.tb-btn.vocab-bank-btn {
+  background: rgba(244, 195, 0, 0.18);
+  border-color: var(--gold);
+  color: #fff;
+  font-weight: 800;
+}
+.tb-btn.vocab-bank-btn:hover {
+  background: rgba(244, 195, 0, 0.32);
+}
+.vocab-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 21, 68, 0.68);
+  backdrop-filter: blur(4px);
+  z-index: 9500;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+.vocab-modal-backdrop.open { display: flex; }
+.vocab-modal-box {
+  width: min(980px, 96vw);
+  max-height: 88vh;
+  background: #fff;
+  border-radius: 18px;
+  border: 2.5px solid var(--navy);
+  box-shadow: 0 24px 60px rgba(10, 21, 68, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.vocab-modal-head {
+  background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+  color: #fff;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 3px solid var(--gold);
+}
+.vocab-modal-title {
+  font-size: 17px;
+  font-weight: 800;
+}
+.vocab-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+.vocab-tab-btn {
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 2px solid #111827;
+  background: #fff;
+  color: #000;
+  font-weight: 800;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+.vocab-tab-btn.active {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+.vocab-grid {
+  padding: 14px 16px 20px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+.vocab-card {
+  border: 2px solid #111827;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+.vocab-card img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.vocab-word-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.vocab-word-name {
+  font-size: 17px;
+  font-weight: 900;
+  color: #000;
+}
+.vocab-form-pill {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--navy);
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+.vocab-pron {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.vocab-meaning {
+  font-size: 13px;
+  font-weight: 600;
+  color: #000;
+  line-height: 1.35;
+}
+.vocab-listen-mini {
+  margin-top: 2px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.8px solid #111827;
+  background: #fff;
+  color: #000;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.vocab-listen-mini:hover { background: #eef2ff; }
+@media (max-width: 640px) {
+  .vocab-3d-thumb { width: 62px; height: 62px; }
+  .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+}
+</style>
+
+</head>
+<body>
+
+<canvas id="fxCanvas"></canvas>
+
+<!-- Motivational Visual + Audio Toast -->
+<div id="motToast" role="status" aria-live="polite">
+  <img id="toastGif" class="toast-gif" alt="" style="display:none">
+  <span id="toastEmoji" class="toast-emoji">🌟</span>
+  <div class="toast-body">
+    <div id="toastTitle" class="toast-title">Brilliant!</div>
+    <div id="toastMsg" class="toast-msg">Outstanding work!</div>
+  </div>
+</div>
+
+<!-- Sticky Top Navigation & Gamified Progress Bar -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="tb-brand">
+      <img id="topLogoImg" alt="Ajyal Logo">
+      <div class="tb-progress-wrap">
+        <div class="tb-progress-label">
+          <span>Progress</span>
+          <span id="tbProgText">0 / 0</span>
+        </div>
+        <div class="tb-progress-track">
+          <div id="tbProgFill" class="tb-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tb-stats">
+      <span class="stat-pill xp" title="Experience Points">⭐ <span id="tbXP">0</span> XP</span>
+      <span class="stat-pill streak" title="Current Answer Streak">🔥 <span id="tbStreak">0</span></span>
+    </div>
+
+    <div class="tb-actions">
+      <select id="qJumpSelect" class="tb-select" aria-label="Jump to Question"></select>
+      <button type="button" class="tb-btn vocab-bank-btn" onclick="openVocabModal(1)">📚 3D Words (48)</button>
+      <button type="button" class="tb-btn primary-report" onclick="scrollToReport()">📊 Diagnostic Report</button>
+      <button type="button" id="aiVoiceBtn" class="tb-btn" onclick="openAIModal()">🎙️ AI Voice</button>
+      <button type="button" id="muteBtn" class="tb-btn" onclick="toggleMute()">🔊 Sound On</button>
+    </div>
+  </div>
+</header>
+
+<main class="sheet-wrap">
+  <div class="paper-sheet">
+
+    <!-- Official Ajyal Al-Mawaheb Institutional Header -->
+    <div class="school-header">
+      <img id="mainLogoImg" class="school-logo" alt="Ajyal Al-Mawaheb Schools Logo">
+      <div class="school-titles">
+        <h1 class="school-name" id="hdrSchool">Ajyal Al-Mawaheb Schools</h1>
+        <div class="exam-main-title" id="hdrTitle">English Language — Interactive Question Bank</div>
+        <p class="exam-sub-meta" id="hdrMeta"></p>
+      </div>
+    </div>
+
+    <div class="quad-bar"><span></span><span></span><span></span><span></span></div>
+
+    <!-- Interactive Student Info Strip -->
+    <div class="student-strip">
+      <div class="st-field">
+        <label for="stName">Name</label>
+        <input id="stName" type="text" placeholder="Enter student full name..." oninput="saveStudentInfo()">
+      </div>
+      <div class="st-field">
+        <label for="stClass">Class</label>
+        <input id="stClass" type="text" value="" oninput="saveStudentInfo()">
+      </div>
+      <div class="st-field">
+        <label for="stSec">Sec.</label>
+        <input id="stSec" type="text" placeholder="A / B" oninput="saveStudentInfo()">
+      </div>
+      <div class="st-field">
+        <label for="stDate">Date</label>
+        <input id="stDate" type="text" oninput="saveStudentInfo()">
+      </div>
+    </div>
+
+    <!-- Utility Bar -->
+    <div class="mode-toolbar">
+      <div class="mode-tabs" style="display:none"></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span style="font-size:12.5px;color:var(--sec);font-weight:600;">💡 3 Attempts per question · Smart Hints · Audio Reader</span>
+        <button type="button" class="clear-btn" style="min-height:32px;padding:4px 10px;font-size:12px;" onclick="resetAllProgress()">↺ Reset Sheet</button>
+      </div>
+    </div>
+
+    <div id="weakFilterBanner" class="filter-banner">
+      <span>🎯 Targeted Practice Mode: Showing only questions that need reinforcement!</span>
+      <button type="button" class="check-btn" style="min-height:34px;padding:5px 12px;font-size:12.5px;" onclick="exitWeakFilter()">Show All Questions</button>
+    </div>
+
+    <!-- Dynamic One-Item-Per-Screen Questions Container -->
+    <div id="questionsContainer"></div>
+
+    <!-- Step-by-Step Navigation Bar with Bold Next Arrow -->
+    <div id="stepperNav" class="stepper-nav">
+      <button type="button" id="prevStepBtn" class="clear-btn" onclick="stepSection(-1)">← Back</button>
+      <span id="stepIndicator" style="font-weight:800;color:var(--navy);font-size:14px;">1 / 1</span>
+      <button type="button" id="nextStepBtn" class="check-btn next-arrow-btn" onclick="stepSection(1)"></button>
+    </div>
+
+    <button type="button" id="backToQuizBtn" class="check-btn" onclick="backToQuiz()">← Back to Questions</button>
+
+    <!-- Live Skills Mastery Roadmap -->
+    <section id="skillsRoadmapSection" class="q-section">
+      <div class="qhead">
+        <span class="qbadge" id="roadmapBadge">MAP</span>
+        <div class="qins-wrap">
+          <div class="qins" id="roadmapTitle">Student Skills Mastery Roadmap — Live Competency Tracker</div>
+        </div>
+      </div>
+      <div class="qnote" id="roadmapNote">Automatically updates in real time as you complete each question.</div>
+      <div class="smap-header-banner" id="roadmapBanner">Live Learning &amp; Skills Mastery Roadmap</div>
+      <div class="smap-table-wrap">
+        <table class="smap-table">
+          <thead>
+            <tr>
+              <th>Unit &amp; Lesson</th>
+              <th>Target Learning Skill</th>
+              <th>Questions</th>
+              <th>Score</th>
+              <th>Live Status</th>
+            </tr>
+          </thead>
+          <tbody id="liveRoadmapBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Comprehensive Pure-English Diagnostic & Mastery Report -->
+    <section id="diagnosticReportSection" aria-label="Student Diagnostic Report">
+      <div class="rep-hero">
+        <div class="rep-hero-left">
+          <img id="repLogoImg" alt="Ajyal Logo">
+          <div>
+            <h2 class="rep-hero-title" id="repSchoolTitle">AJYAL AL-MAWAHEB PRIVATE SCHOOLS</h2>
+            <p class="rep-hero-sub" id="repHeroSub">Diagnostic Mastery &amp; Learning Analytics Report</p>
+            <p class="rep-hero-sub" id="repStudentLine" style="color:#fef08a;font-weight:700;margin-top:4px;"></p>
+          </div>
+        </div>
+        <div id="repOverallVerdict" class="rep-verdict-pill verdict-developing">IN PROGRESS</div>
+      </div>
+
+      <div class="rep-body">
+        <div class="rep-kpi-grid">
+          <div class="rep-kpi">
+            <div class="rep-kpi-val" id="kpiAccuracy">0%</div>
+            <div class="rep-kpi-lab">First-Try Mastery Rate</div>
+          </div>
+          <div class="rep-kpi">
+            <div class="rep-kpi-val" id="kpiFinalScore">0 / 0</div>
+            <div class="rep-kpi-lab">Total Assisted Points</div>
+          </div>
+          <div class="rep-kpi">
+            <div class="rep-kpi-val" id="kpiMasteredSkills">0 / 0</div>
+            <div class="rep-kpi-lab">Skills Mastered (≥80%)</div>
+          </div>
+          <div class="rep-kpi">
+            <div class="rep-kpi-val" id="kpiHintsReveals">0 / 0</div>
+            <div class="rep-kpi-lab">Hints Used / Reveals</div>
+          </div>
+        </div>
+
+        <div class="rep-domain-bars">
+          <h3 class="rep-sec-title">📊 Competency Breakdown by Language Domain</h3>
+          <div id="domainBarsContainer"></div>
+        </div>
+
+        <div class="rep-two-col">
+          <div class="rep-panel strengths">
+            <h4>🌟 Demonstrated Strengths (Mastered Skills)</h4>
+            <ul id="repStrengthsList" class="rep-list"></ul>
+          </div>
+          <div class="rep-panel weaknesses">
+            <h4>⚠️ Diagnosed Weaknesses &amp; Why Not Mastered</h4>
+            <ul id="repWeaknessesList" class="rep-list"></ul>
+          </div>
+        </div>
+
+        <div class="rep-action-plan">
+          <h4>🚀 Personalized Intensive Action Plan — What to Focus On Next</h4>
+          <ol id="repActionList" class="rep-list" style="color:#1e293b;font-weight:500;"></ol>
+        </div>
+
+        <h3 class="rep-sec-title">📋 Detailed Skill-by-Skill Mastery &amp; Root-Cause Diagnostic Table</h3>
+        <div class="smap-table-wrap" style="border-top:1.5px solid var(--navy);border-radius:10px;">
+          <table class="smap-table">
+            <thead>
+              <tr>
+                <th>Skill &amp; Reference</th>
+                <th>Mastery Verdict</th>
+                <th>Accuracy</th>
+                <th>Diagnostic Analysis (Why Mastered / Why Not Mastered)</th>
+              </tr>
+            </thead>
+            <tbody id="repDetailedTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="rep-actions-bar">
+          <button type="button" class="check-btn" style="background:var(--emerald);" onclick="practiceWeakQuestions()">🎯 Practice Weak Questions Now</button>
+          <button type="button" class="check-btn" onclick="printReportOnly()">🖨️ Print / Save Official Diagnostic Report (PDF)</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Google AI Studio Voice Configuration Modal -->
+<div id="aiModal" class="modal-backdrop" onclick="if(event.target===this)closeAIModal()">
+  <div class="modal-card">
+    <h3>🎙️ Google AI Studio &amp; Neural Voice Engine</h3>
+    <p>Motivational coaching phrases and question readings work <strong>automatically out-of-the-box</strong> on all phones, iPads, and computers using Studio Neural Voices or browser speech. Optionally, connect a live <strong>Google AI Studio API Key</strong> (<code>gemini-2.5-flash-preview-tts</code>) for dynamic Gemini voice synthesis.</p>
+    <div class="modal-field">
+      <label for="aiVoiceSelect">Google AI Studio Persona</label>
+      <select id="aiVoiceSelect">
+        <option value="Kore">Kore (Warm &amp; Encouraging Teacher)</option>
+        <option value="Aoede">Aoede (Expressive &amp; Articulate)</option>
+        <option value="Puck">Puck (Energetic &amp; Cheerful)</option>
+        <option value="Zephyr">Zephyr (Calm &amp; Clear)</option>
+      </select>
+    </div>
+    <div class="modal-field">
+      <label for="aiKeyInput">Google AI Studio API Key (Optional — starts with AIza...)</label>
+      <input id="aiKeyInput" type="password" placeholder="Leave blank to use built-in Studio Neural Voice...">
+    </div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px;">
+      <button type="button" class="clear-btn" onclick="testMotivationalVoice()">🔊 Test Voice</button>
+      <button type="button" class="check-btn" onclick="saveAISettings()">Save &amp; Apply</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const BANK_DATA = {"meta": {"storageId": "ajyal_tg2_u1u2_vocab_3d_v1", "school": "Ajyal Al-Mawaheb Schools", "reportSchool": "AJYAL AL-MAWAHEB PRIVATE SCHOOLS", "subject": "English Vocabulary", "exam_title": "Units 1 & 2 Vocabulary Bank (3D Illustrated)", "grade": "Grade 5", "book": "Top Goal 2", "units": "Units 1 & 2 Vocabulary: Personal Interests & House Designs", "term": "First Term", "academic_year": "1447-1448 H", "end_text": "Vocabulary Mastery • Ajyal Al-Mawaheb Schools ⭐"}, "vocabList": [{"id": "v01", "unit": 1, "word": "amazing", "form": "Adjective", "pron": "a-MA-zing", "meaning": "Very surprising in a great way.", "image": "amazing.png", "audioId": "w_amazing"}, {"id": "v02", "unit": 1, "word": "enormous", "form": "Adjective", "pron": "e-NOR-mous", "meaning": "Extremely big or huge.", "image": "enormous.png", "audioId": "w_enormous"}, {"id": "v03", "unit": 1, "word": "excellent", "form": "Adjective", "pron": "EX-cel-lent", "meaning": "Done very well; top quality.", "image": "excellent.png", "audioId": "w_excellent"}, {"id": "v04", "unit": 1, "word": "friendly", "form": "Adjective", "pron": "FRIEND-ly", "meaning": "Kind, warm, and nice to others.", "image": "friendly.png", "audioId": "w_friendly"}, {"id": "v05", "unit": 1, "word": "funny", "form": "Adjective", "pron": "FUN-ny", "meaning": "Makes people laugh and smile.", "image": "funny.png", "audioId": "w_funny"}, {"id": "v06", "unit": 1, "word": "important", "form": "Adjective", "pron": "im-POR-tant", "meaning": "Having high value; matters a lot.", "image": "important.png", "audioId": "w_important"}, {"id": "v07", "unit": 1, "word": "interesting", "form": "Adjective", "pron": "IN-ter-est-ing", "meaning": "Fun to learn about; catches attention.", "image": "interesting.png", "audioId": "w_interesting"}, {"id": "v08", "unit": 1, "word": "lovely", "form": "Adjective", "pron": "LOVE-ly", "meaning": "Very pretty, pleasant, or charming.", "image": "lovely.png", "audioId": "w_lovely"}, {"id": "v09", "unit": 1, "word": "lucky", "form": "Adjective", "pron": "LUCK-y", "meaning": "Having good things happen by chance.", "image": "lucky.png", "audioId": "w_lucky"}, {"id": "v10", "unit": 1, "word": "noisy", "form": "Adjective", "pron": "NOI-sy", "meaning": "Full of loud sounds.", "image": "noisy.png", "audioId": "w_noisy"}, {"id": "v11", "unit": 1, "word": "popular", "form": "Adjective", "pron": "POP-u-lar", "meaning": "Liked or enjoyed by many people.", "image": "popular.png", "audioId": "w_popular"}, {"id": "v12", "unit": 1, "word": "special", "form": "Adjective", "pron": "SPE-cial", "meaning": "Unique and different from ordinary things.", "image": "special.png", "audioId": "w_special"}, {"id": "v13", "unit": 1, "word": "tidy", "form": "Adjective", "pron": "TI-dy", "meaning": "Clean, neat, and well organized.", "image": "tidy.png", "audioId": "w_tidy"}, {"id": "v14", "unit": 1, "word": "wonderful", "form": "Adjective", "pron": "WON-der-ful", "meaning": "Very good and full of joy.", "image": "wonderful.png", "audioId": "w_wonderful"}, {"id": "v15", "unit": 1, "word": "enjoy", "form": "Verb", "pron": "en-JOY", "meaning": "To like doing something very much.", "image": "enjoy.png", "audioId": "w_enjoy"}, {"id": "v16", "unit": 1, "word": "excited", "form": "Adjective", "pron": "ex-CI-ted", "meaning": "Feeling very happy and eager.", "image": "excited.png", "audioId": "w_excited"}, {"id": "v17", "unit": 1, "word": "horrible", "form": "Adjective", "pron": "HOR-ri-ble", "meaning": "Very bad, unpleasant, or awful.", "image": "horrible.png", "audioId": "w_horrible"}, {"id": "v18", "unit": 1, "word": "messy", "form": "Adjective", "pron": "MES-sy", "meaning": "Dirty or scattered with things.", "image": "messy.png", "audioId": "w_messy"}, {"id": "v19", "unit": 1, "word": "ride", "form": "Noun / Verb", "pron": "RIDE", "meaning": "A fair attraction; to travel on something.", "image": "ride.png", "audioId": "w_ride"}, {"id": "v20", "unit": 1, "word": "unfriendly", "form": "Adjective (un-)", "pron": "un-FRIEND-ly", "meaning": "Not friendly or welcoming.", "image": "unfriendly.png", "audioId": "w_unfriendly"}, {"id": "v21", "unit": 1, "word": "unkind", "form": "Adjective (un-)", "pron": "un-KIND", "meaning": "Not kind; rude or mean.", "image": "unkind.png", "audioId": "w_unkind"}, {"id": "v22", "unit": 1, "word": "unlucky", "form": "Adjective (un-)", "pron": "un-LUCK-y", "meaning": "Having bad luck.", "image": "unlucky.png", "audioId": "w_unlucky"}, {"id": "v23", "unit": 1, "word": "untidy", "form": "Adjective (un-)", "pron": "un-TI-dy", "meaning": "Not neat or organized.", "image": "untidy.png", "audioId": "w_untidy"}, {"id": "v24", "unit": 1, "word": "unusual", "form": "Adjective (un-)", "pron": "un-U-su-al", "meaning": "Rare or different from normal.", "image": "unusual.png", "audioId": "w_unusual"}, {"id": "v25", "unit": 2, "word": "architect", "form": "Noun", "pron": "AR-chi-tect", "meaning": "A person who designs buildings.", "image": "architect.png", "audioId": "w_architect"}, {"id": "v26", "unit": 2, "word": "basement", "form": "Noun", "pron": "BASE-ment", "meaning": "A room built below the ground floor.", "image": "basement.png", "audioId": "w_basement"}, {"id": "v27", "unit": 2, "word": "design", "form": "Noun / Verb", "pron": "de-SIGN", "meaning": "A plan or style; to plan a look.", "image": "design.png", "audioId": "w_design"}, {"id": "v28", "unit": 2, "word": "entrance", "form": "Noun", "pron": "EN-trance", "meaning": "A door or opening to enter a place.", "image": "entrance.png", "audioId": "w_entrance"}, {"id": "v29", "unit": 2, "word": "fridge", "form": "Noun", "pron": "FRIDGE", "meaning": "A kitchen machine that keeps food cold.", "image": "fridge.png", "audioId": "w_fridge"}, {"id": "v30", "unit": 2, "word": "gate", "form": "Noun", "pron": "GATE", "meaning": "An outdoor door in a fence or wall.", "image": "gate.png", "audioId": "w_gate"}, {"id": "v31", "unit": 2, "word": "key", "form": "Noun", "pron": "KEY", "meaning": "A metal piece used to unlock doors.", "image": "key.png", "audioId": "w_key"}, {"id": "v32", "unit": 2, "word": "layout", "form": "Noun", "pron": "LAY-out", "meaning": "How rooms and spaces are arranged.", "image": "layout.png", "audioId": "w_layout"}, {"id": "v33", "unit": 2, "word": "materials", "form": "Noun (plural)", "pron": "ma-TE-ri-als", "meaning": "Wood, bricks, or glass used to build.", "image": "materials.png", "audioId": "w_materials"}, {"id": "v34", "unit": 2, "word": "measurements", "form": "Noun (plural)", "pron": "MEA-sure-ments", "meaning": "Exact numbers showing length or size.", "image": "measurements.png", "audioId": "w_measurements"}, {"id": "v35", "unit": 2, "word": "oven", "form": "Noun", "pron": "O-ven", "meaning": "A hot kitchen box for baking food.", "image": "oven.png", "audioId": "w_oven"}, {"id": "v36", "unit": 2, "word": "phone", "form": "Noun / Verb", "pron": "PHONE", "meaning": "A device for calling; to call someone.", "image": "phone.png", "audioId": "w_phone"}, {"id": "v37", "unit": 2, "word": "screen", "form": "Noun / Verb", "pron": "SCREEN", "meaning": "A flat display surface; to show a movie.", "image": "screen.png", "audioId": "w_screen"}, {"id": "v38", "unit": 2, "word": "Wi-Fi", "form": "Noun", "pron": "WI-Fi", "meaning": "Wireless connection to the internet.", "image": "wifi.png", "audioId": "w_wifi"}, {"id": "v39", "unit": 2, "word": "actually", "form": "Adverb", "pron": "AC-tu-al-ly", "meaning": "In fact; used to correct politely.", "image": "actually.png", "audioId": "w_actually"}, {"id": "v40", "unit": 2, "word": "corner", "form": "Noun / Verb", "pron": "COR-ner", "meaning": "Where two walls meet; to trap in a spot.", "image": "corner.png", "audioId": "w_corner"}, {"id": "v41", "unit": 2, "word": "cushion", "form": "Noun", "pron": "CUSH-ion", "meaning": "A soft pillow placed on a sofa or chair.", "image": "cushion.png", "audioId": "w_cushion"}, {"id": "v42", "unit": 2, "word": "else", "form": "Adverb", "pron": "ELSE", "meaning": "More, extra, or different.", "image": "else.png", "audioId": "w_else"}, {"id": "v43", "unit": 2, "word": "empty", "form": "Adjective", "pron": "EMP-ty", "meaning": "Holding nothing inside.", "image": "empty.png", "audioId": "w_empty"}, {"id": "v44", "unit": 2, "word": "front", "form": "Adjective / Noun", "pron": "FRONT", "meaning": "The side that faces forward.", "image": "front.png", "audioId": "w_front"}, {"id": "v45", "unit": 2, "word": "instead", "form": "Adverb", "pron": "in-STEAD", "meaning": "In place of another choice.", "image": "instead.png", "audioId": "w_instead"}, {"id": "v46", "unit": 2, "word": "later", "form": "Adverb", "pron": "LA-ter", "meaning": "At a time after now.", "image": "later.png", "audioId": "w_later"}, {"id": "v47", "unit": 2, "word": "shelf", "form": "Noun", "pron": "SHELF", "meaning": "A flat board on a wall holding items.", "image": "shelf.png", "audioId": "w_shelf"}, {"id": "v48", "unit": 2, "word": "take", "form": "Verb", "pron": "TAKE", "meaning": "To need a certain amount of time.", "image": "take.png", "audioId": "w_take"}], "skills": [{"id": "V01", "unit": "Unit 1 (SB p. 10–11)", "domain": "Meaning", "name": "Unit 1 Vocabulary Meanings", "questions": "Q1 (Items 1–6)", "masteryGoal": "Identifying exact English meanings of Unit 1 descriptive adjectives.", "defaultWhyWeak": "Confusing similar positive adjectives or overlooking picture and context clues.", "actionPlan": "Open the 3D Word Bank and review Unit 1 words with their pictures and short English definitions."}, {"id": "V02", "unit": "Unit 2 (SB p. 22–28)", "domain": "Meaning", "name": "Unit 2 House & Design Meanings", "questions": "Q2 (Items 1–6)", "masteryGoal": "Recognizing English definitions for house parts, architecture, and home terms.", "defaultWhyWeak": "Mixing up house-design terms such as layout, materials, and measurements.", "actionPlan": "Review Unit 2 words in the 3D Word Bank and link each 3D picture with its definition."}, {"id": "V03", "unit": "Units 1–2 (SB p. 10, 22, 28)", "domain": "Meaning", "name": "Matching Words to Concise Definitions", "questions": "Q3 (Items 1–2)", "masteryGoal": "Accurately pairing target vocabulary words with short English definitions.", "defaultWhyWeak": "Rushing through matching tables without checking key clue words in each definition.", "actionPlan": "Match the clearest pairs first (like 'cold food' -> fridge) to narrow remaining choices."}, {"id": "V04", "unit": "Units 1–2 (SB p. 11, 28)", "domain": "Meaning", "name": "Vocabulary in Context (Word Bank)", "questions": "Q4 (Items 1–2)", "masteryGoal": "Selecting the right Unit 1 and Unit 2 words to complete meaningful short texts.", "defaultWhyWeak": "Choosing a word that does not fit the sentence meaning or word class.", "actionPlan": "Read the full sentence around each blank to decide if it needs an adjective, verb, or noun."}, {"id": "V05", "unit": "Unit 1 (SB p. 10, 16)", "domain": "Pronunciation", "name": "Syllable Stress (Unit 1 Words)", "questions": "Q5 (Items 1–4)", "masteryGoal": "Recognizing the stressed syllable in multi-syllable Unit 1 adjectives.", "defaultWhyWeak": "Stressing the first syllable by default instead of listening to the loud beat.", "actionPlan": "Tap Listen on each word and clap louder on the bold stressed syllable (e.g., a-MA-zing)."}, {"id": "V06", "unit": "Unit 2 (SB p. 22, 28)", "domain": "Pronunciation", "name": "Silent Letters & Key Sounds (Unit 2)", "questions": "Q6 (Items 1–4)", "masteryGoal": "Identifying key sounds and silent letters in design, architect, phone, and cushion.", "defaultWhyWeak": "Reading tricky letter pairs ('ch', 'ph', 'gn', 'sh') literally instead of by sound.", "actionPlan": "Listen twice to each Unit 2 word: de-SIGN (silent g), AR-chi-tect (/k/), PHONE (/f/)."}, {"id": "V07", "unit": "Unit 1 (SB p. 16 & 19)", "domain": "Form", "name": "Prefix un- Word Formation", "questions": "Q7 (Items 1–5)", "masteryGoal": "Forming accurate negative opposites using the prefix 'un-' with root adjectives.", "defaultWhyWeak": "Picking the positive root word instead of its 'un-' opposite or mixing meanings.", "actionPlan": "Remember: prefix 'un-' always means 'not' (un + kind = not kind, un + tidy = not tidy)."}, {"id": "V08", "unit": "Units 1–2 (SB p. 16, 28, 31)", "domain": "Form", "name": "Parts of Speech & Verb/Noun Duality", "questions": "Q8 (Items 1–5)", "masteryGoal": "Identifying whether words like design, screen, corner, and ride act as verbs, nouns, or adverbs.", "defaultWhyWeak": "Not checking sentence clues ('a/the' before nouns vs. 'will/to' before verbs).", "actionPlan": "Check the word before it: 'the/a + word' = Noun; 'will / to / subject + word' = Verb."}, {"id": "V09", "unit": "Unit 1 (SB p. 10 & 16)", "domain": "Spelling", "name": "Accurate Spelling — Unit 1 Words", "questions": "Q9 (Items 1–4)", "masteryGoal": "Recognizing exact letter patterns in double-consonant and multi-syllable Unit 1 words.", "defaultWhyWeak": "Dropping double letters ('rr', 'ss', 'll') or swapping middle vowels.", "actionPlan": "Break long words into spelling chunks: hor-ri-ble, mes-sy, won-der-ful, in-ter-est-ing."}, {"id": "V10", "unit": "Unit 2 (SB p. 22 & 28)", "domain": "Spelling", "name": "Accurate Spelling — Unit 2 Words", "questions": "Q10 (Items 1–4)", "masteryGoal": "Spelling challenging Unit 2 words like measurements, architect, instead, and actually.", "defaultWhyWeak": "Missing silent or unstressed letters ('ea' in instead, 'ch' in architect, 'll' in actually).", "actionPlan": "Look closely at tricky spots: arch-i-tect, mea-sure-ments, in-stead, ac-tu-al-ly."}, {"id": "V11", "unit": "Units 1–2 (SB p. 10, 16, 22, 28)", "domain": "Orthography", "name": "Complete the Missing Letters (3D Visuals)", "questions": "Q11 (Items 1–6)", "masteryGoal": "Supplying missing vowels and letters accurately using 3D picture and meaning cues.", "defaultWhyWeak": "Mixing up short and long vowel letters inside familiar vocabulary words.", "actionPlan": "Say the word aloud slowly while looking at the 3D picture, then test each vowel sound."}, {"id": "V12", "unit": "Units 1–2 (SB p. 10–28)", "domain": "Rearrange", "name": "Rearranging Vocabulary Definitions", "questions": "Q12 (Items 1–6)", "masteryGoal": "Ordering word chips cleanly to build accurate English vocabulary definitions.", "defaultWhyWeak": "Placing the verb or describing phrase out of order when forming definitions.", "actionPlan": "Always start with the yellow highlighted chip, then add the verb ('is/means/holds/connects')."}], "questions": [{"qNum": 1, "audioId": "vq01_head", "instruction": "Meaning (Unit 1): Match each 3D picture and clue.", "note": "Look at the 3D image and choose the exact word.", "items": [{"type": "mcq", "id": "vq1_1", "num": 1, "skillId": "V01", "image": "amazing.png", "text": "Which word means 'very surprising in a great way'?", "options": ["amazing", "noisy", "empty", "later"], "answer": 0, "audioId": "vq01_i01", "spokenText": "Item 1. Which word means very surprising in a great way? a) amazing. b) noisy. c) empty. d) later.", "hint1": "Look at the sparkling 3D star picture.", "hint2": "'Amazing' means wonderful and surprising in a good way.", "explanation": "'Amazing' means very surprising in a great way."}, {"type": "mcq", "id": "vq1_2", "num": 2, "skillId": "V01", "image": "enormous.png", "text": "Look at the giant elephant. Which word means 'extremely big'?", "options": ["tidy", "enormous", "lucky", "funny"], "answer": 1, "audioId": "vq01_i02", "spokenText": "Item 2. Look at the giant elephant. Which word means extremely big? a) tidy. b) enormous. c) lucky. d) funny.", "hint1": "Compare the giant elephant to the tiny mouse in the 3D picture.", "hint2": "'Enormous' is a strong adjective meaning huge or extremely big.", "explanation": "'Enormous' means extremely big or huge."}, {"type": "mcq", "id": "vq1_3", "num": 3, "skillId": "V01", "image": "friendly.png", "text": "Which word means 'kind, warm, and nice to others'?", "options": ["noisy", "horrible", "friendly", "messy"], "answer": 2, "audioId": "vq01_i03", "spokenText": "Item 3. Which word means kind, warm, and nice to others? a) noisy. b) horrible. c) friendly. d) messy.", "hint1": "Look at the two smiling kids shaking hands.", "hint2": "A person who acts like a good friend is 'friendly'.", "explanation": "'Friendly' means kind, warm, and nice to other people."}, {"type": "mcq", "id": "vq1_4", "num": 4, "skillId": "V01", "image": "popular.png", "text": "Which word means 'liked or enjoyed by many people'?", "options": ["popular", "untidy", "unkind", "empty"], "answer": 0, "audioId": "vq01_i04", "spokenText": "Item 4. Which word means liked or enjoyed by many people? a) popular. b) untidy. c) unkind. d) empty.", "hint1": "Look at the smiling kid surrounded by cheering friends.", "hint2": "'Popular' describes someone or something many people like.", "explanation": "'Popular' means liked or enjoyed by many people."}, {"type": "mcq", "id": "vq1_5", "num": 5, "skillId": "V01", "image": "noisy.png", "text": "Look at the loud megaphone. Which word means 'full of loud sounds'?", "options": ["lovely", "noisy", "special", "tidy"], "answer": 1, "audioId": "vq01_i05", "spokenText": "Item 5. Look at the loud megaphone. Which word means full of loud sounds? a) lovely. b) noisy. c) special. d) tidy.", "hint1": "This word comes from the noun 'noise'.", "hint2": "A loud room or megaphone is 'noisy'.", "explanation": "'Noisy' means making or full of loud sounds."}, {"type": "mcq", "id": "vq1_6", "num": 6, "skillId": "V01", "image": "special.png", "text": "Which word means 'unique and different from ordinary things'?", "options": ["messy", "horrible", "special", "unlucky"], "answer": 2, "audioId": "vq01_i06", "spokenText": "Item 6. Which word means unique and different from ordinary things? a) messy. b) horrible. c) special. d) unlucky.", "hint1": "Look at the glowing royal blue gift box with a golden ribbon.", "hint2": "'Special' describes something unique and treasured.", "explanation": "'Special' means unique and different from ordinary things."}]}, {"qNum": 2, "audioId": "vq02_head", "instruction": "Meaning (Unit 2): Match each 3D picture and clue.", "note": "Choose the exact house or design word.", "items": [{"type": "mcq", "id": "vq2_1", "num": 1, "skillId": "V02", "image": "architect.png", "text": "Who is the person who plans and designs buildings?", "options": ["architect", "basement", "cushion", "entrance"], "answer": 0, "audioId": "vq02_i01", "spokenText": "Item 1. Who is the person who plans and designs buildings? a) architect. b) basement. c) cushion. d) entrance.", "hint1": "Look at the 3D designer wearing a yellow hard hat with blueprints.", "hint2": "An 'architect' designs houses and towers.", "explanation": "An 'architect' is a professional who designs buildings."}, {"type": "mcq", "id": "vq2_2", "num": 2, "skillId": "V02", "image": "basement.png", "text": "What is the room built below the ground floor?", "options": ["shelf", "basement", "gate", "oven"], "answer": 1, "audioId": "vq02_i02", "spokenText": "Item 2. What is the room built below the ground floor? a) shelf. b) basement. c) gate. d) oven.", "hint1": "Look at the underground room at the bottom of the 3D house.", "hint2": "The bottom underground floor is called a 'basement'.", "explanation": "A 'basement' is a floor or room built below ground level."}, {"type": "mcq", "id": "vq2_3", "num": 3, "skillId": "V02", "image": "entrance.png", "text": "What is the door or opening where you enter a building?", "options": ["fridge", "layout", "entrance", "screen"], "answer": 2, "audioId": "vq02_i03", "spokenText": "Item 3. What is the door or opening where you enter a building? a) fridge. b) layout. c) entrance. d) screen.", "hint1": "It starts with the same letters as the verb 'enter'.", "hint2": "You walk through the 'entrance' to enter a house.", "explanation": "An 'entrance' is the doorway or opening used to enter a place."}, {"type": "mcq", "id": "vq2_4", "num": 4, "skillId": "V02", "image": "layout.png", "text": "What word means 'how rooms and spaces are arranged'?", "options": ["layout", "key", "phone", "cushion"], "answer": 0, "audioId": "vq02_i04", "spokenText": "Item 4. What word means how rooms and spaces are arranged? a) layout. b) key. c) phone. d) cushion.", "hint1": "Look at the 3D top-down floor map showing where each room sits.", "hint2": "A floor plan showing room arrangement is a 'layout'.", "explanation": "A 'layout' shows how rooms and areas are arranged in a building."}, {"type": "mcq", "id": "vq2_5", "num": 5, "skillId": "V02", "image": "materials.png", "text": "What word names bricks, wood, steel, and glass used to build?", "options": ["measurements", "materials", "entrances", "screens"], "answer": 1, "audioId": "vq02_i05", "spokenText": "Item 5. What word names bricks, wood, steel, and glass used to build? a) measurements. b) materials. c) entrances. d) screens.", "hint1": "Look at the 3D stack of bricks, wooden planks, and steel beams.", "hint2": "Builders use strong 'materials' to construct walls and roofs.", "explanation": "'Materials' are the physical items (like wood, bricks, and glass) used for building."}, {"type": "mcq", "id": "vq2_6", "num": 6, "skillId": "V02", "image": "measurements.png", "text": "What are the exact numbers showing a room's length or size?", "options": ["gates", "shelves", "measurements", "cushions"], "answer": 2, "audioId": "vq02_i06", "spokenText": "Item 6. What are the exact numbers showing a room's length or size? a) gates. b) shelves. c) measurements. d) cushions.", "hint1": "Look at the 3D yellow measuring tape and ruler.", "hint2": "The word comes from the verb 'measure' -> 'measurements'.", "explanation": "'Measurements' are the exact size or length numbers of a room or object."}]}, {"qNum": 3, "audioId": "vq03_head", "instruction": "Meaning — Matching: Pair each word with its meaning.", "note": "Match Column (A) with the concise English definition.", "items": [{"type": "match", "id": "vq3_1", "num": 1, "skillId": "V03", "header_left": "Unit 1 Word", "header_mid": "Answer", "header_right": "Concise English Meaning", "left": ["excellent", "funny", "important", "interesting", "lovely"], "right": ["Very pretty, pleasant, or charming.", "Having high value; matters a lot.", "Done very well; top quality.", "Fun to learn about; catches attention.", "Makes people laugh and smile."], "answer": [2, 4, 1, 3, 0], "audioId": "vq03_i01", "spokenText": "Match each Unit 1 word with its meaning: 1, excellent. 2, funny. 3, important. 4, interesting. 5, lovely.", "hint1": "Link 'funny' with 'laugh', and 'lovely' with 'pretty'.", "hint2": "1->c (excellent), 2->e (funny), 3->b (important), 4->d (interesting), 5->a (lovely).", "explanation": "excellent=top quality, funny=makes people laugh, important=high value, interesting=fun to learn, lovely=pretty."}, {"type": "match", "id": "vq3_2", "num": 2, "skillId": "V03", "header_left": "Unit 2 Word", "header_mid": "Answer", "header_right": "Concise English Meaning", "left": ["fridge", "gate", "key", "oven", "shelf"], "right": ["A flat board on a wall holding items.", "A metal piece used to unlock doors.", "A hot kitchen box for baking food.", "A kitchen machine that keeps food cold.", "An outdoor door in a fence or wall."], "answer": [3, 4, 1, 2, 0], "audioId": "vq03_i02", "spokenText": "Match each Unit 2 word with its meaning: 1, fridge. 2, gate. 3, key. 4, oven. 5, shelf.", "hint1": "Check kitchen clues: cold food = fridge; hot baking box = oven.", "hint2": "1->d (fridge), 2->e (gate), 3->b (key), 4->c (oven), 5->a (shelf).", "explanation": "fridge=keeps food cold, gate=outdoor door, key=unlocks doors, oven=bakes food, shelf=wall board."}]}, {"qNum": 4, "audioId": "vq04_head", "instruction": "Meaning — Word Bank: Complete each short passage.", "note": "Tap a word chip, then tap a blank [ ___ ] below.", "subType": "wordbank", "wordbank": ["lucky", "tidy", "wonderful", "enjoy"], "items": [{"type": "fill", "id": "vq4_1", "num": 1, "skillId": "V04", "image": "wonderful.png", "text": "Our class had a [ ___ ] art day! We felt very [ ___ ] to win gold ribbons. Everyone worked hard to [ ___ ] painting, and we left our desks clean and [ ___ ].", "answer": ["wonderful", "lucky", "enjoy", "tidy"], "audioId": "vq04_i01", "spokenText": "Complete the Unit 1 text using lucky, tidy, wonderful, enjoy. Our class had a blank art day! We felt very blank to win gold ribbons. Everyone worked hard to blank painting, and we left our desks clean and blank.", "hint1": "Blank 1 = great day; Blank 2 = good fortune; Blank 3 = verb (like doing); Blank 4 = neat.", "hint2": "Order: wonderful -> lucky -> enjoy -> tidy.", "explanation": "wonderful (great), lucky (good fortune), enjoy (like doing), tidy (clean and neat)."}]}, {"qNum": 5, "audioId": "vq05_head", "instruction": "Meaning — Unit 2 Word Bank: Complete the description.", "note": "Tap a word chip, then tap a blank [ ___ ] below.", "subType": "wordbank", "wordbank": ["cushion", "empty", "front", "corner"], "items": [{"type": "fill", "id": "vq5_1", "num": 1, "skillId": "V04", "image": "cushion.png", "text": "Our sunny [ ___ ] room has a cozy reading [ ___ ] near the lamp. I placed a soft teal [ ___ ] on the chair, and the cookie jar beside it is now completely [ ___ ]!", "answer": ["front", "corner", "cushion", "empty"], "audioId": "vq05_i01", "spokenText": "Complete the Unit 2 text using cushion, empty, front, corner. Our sunny blank room has a cozy reading blank near the lamp. I placed a soft teal blank on the chair, and the cookie jar beside it is now completely blank!", "hint1": "Blank 1 = side facing forward; Blank 2 = where walls meet; Blank 3 = soft pillow; Blank 4 = nothing inside.", "hint2": "Order: front -> corner -> cushion -> empty.", "explanation": "front (facing forward), corner (wall meeting spot), cushion (soft pillow), empty (nothing inside)."}]}, {"qNum": 6, "audioId": "vq06_head", "instruction": "Pronunciation (Unit 1): Choose the stressed syllable.", "note": "Tap Read and listen for the loudest beat.", "items": [{"type": "mcq", "id": "vq6_1", "num": 1, "skillId": "V05", "image": "amazing.png", "text": "Which syllable is stressed in the word 'amazing'?", "options": ["A-ma-zing", "a-MA-zing", "a-ma-ZING", "Only 1 syllable"], "answer": 1, "audioId": "vq06_i01", "spokenText": "Item 1. Listen carefully: amazing, a-MA-zing. Which syllable is stressed in amazing?", "hint1": "Say 'a-MA-zing' slowly and listen to the middle beat.", "hint2": "The second syllable 'MA' is the loudest: a-MA-zing.", "explanation": "'Amazing' has 3 syllables with stress on the second syllable: a-MA-zing."}, {"type": "mcq", "id": "vq6_2", "num": 2, "skillId": "V05", "image": "enormous.png", "text": "Which syllable is stressed in the word 'enormous'?", "options": ["E-nor-mous", "e-nor-MOUS", "e-NOR-mous", "Only 2 syllables"], "answer": 2, "audioId": "vq06_i02", "spokenText": "Item 2. Listen carefully: enormous, e-NOR-mous. Which syllable is stressed in enormous?", "hint1": "Clap three beats: e - NOR - mous.", "hint2": "The middle syllable 'NOR' carries the main stress.", "explanation": "'Enormous' is pronounced e-NOR-mous with stress on the second syllable."}, {"type": "mcq", "id": "vq6_3", "num": 3, "skillId": "V05", "image": "important.png", "text": "Which syllable is stressed in the word 'important'?", "options": ["im-POR-tant", "IM-por-tant", "im-por-TANT", "Only 2 syllables"], "answer": 0, "audioId": "vq06_i03", "spokenText": "Item 3. Listen carefully: important, im-POR-tant. Which syllable is stressed in important?", "hint1": "Listen to the strong 'POR' sound in the middle.", "hint2": "Say 'im-POR-tant'—the second syllable is stressed.", "explanation": "'Important' is stressed on the second syllable: im-POR-tant."}, {"type": "mcq", "id": "vq6_4", "num": 4, "skillId": "V05", "image": "excited.png", "text": "Which syllable is stressed in the word 'excited'?", "options": ["EX-ci-ted", "ex-CI-ted", "ex-ci-TED", "Only 2 syllables"], "answer": 1, "audioId": "vq06_i04", "spokenText": "Item 4. Listen carefully: excited, ex-CI-ted. Which syllable is stressed in excited?", "hint1": "Listen to the bright long 'I' sound in the middle.", "hint2": "The stress falls on 'CI': ex-CI-ted.", "explanation": "'Excited' has 3 syllables with main stress on 'CI': ex-CI-ted."}]}, {"qNum": 7, "audioId": "vq07_head", "instruction": "Pronunciation (Unit 2): Silent letters & key sounds.", "note": "Tap Read and listen carefully to each target sound.", "items": [{"type": "mcq", "id": "vq7_1", "num": 1, "skillId": "V06", "image": "design.png", "text": "Which letter is SILENT when you say 'design'?", "options": ["d", "s", "g", "n"], "answer": 2, "audioId": "vq07_i01", "spokenText": "Item 1. Listen to the word: design. Which letter is silent in design? a) d. b) s. c) g. d) n.", "hint1": "Listen to the end of 'design'—it sounds like 'de-ZINE'.", "hint2": "You do not pronounce the letter 'g' before 'n' in 'design'.", "explanation": "In 'design', the letter 'g' is silent (pronounced de-ZINE)."}, {"type": "mcq", "id": "vq7_2", "num": 2, "skillId": "V06", "image": "architect.png", "text": "How do the letters 'ch' sound in 'architect'?", "options": ["Like /k/ in 'cat'", "Like /ch/ in 'chair'", "Like /sh/ in 'shoe'", "Completely silent"], "answer": 0, "audioId": "vq07_i02", "spokenText": "Item 2. Listen to the word: architect. How do the letters c h sound in architect?", "hint1": "Say 'AR-ki-tect' aloud.", "hint2": "In 'architect', 'ch' makes a hard /k/ sound like in 'cat'.", "explanation": "In 'architect', the letters 'ch' are pronounced /k/ (AR-ki-tect)."}, {"type": "mcq", "id": "vq7_3", "num": 3, "skillId": "V06", "image": "phone.png", "text": "How do the letters 'ph' sound at the start of 'phone'?", "options": ["Like /p/ in 'pen'", "Like /f/ in 'fish'", "Like /v/ in 'van'", "Like /b/ in 'box'"], "answer": 1, "audioId": "vq07_i03", "spokenText": "Item 3. Listen to the word: phone. How do the letters p h sound in phone?", "hint1": "Listen to the opening sound of 'phone'.", "hint2": "'ph' together always sounds like /f/ (as in 'fish' or 'photo').", "explanation": "The letters 'ph' in 'phone' make the /f/ sound."}, {"type": "mcq", "id": "vq7_4", "num": 4, "skillId": "V06", "image": "cushion.png", "text": "How many syllables does the word 'cushion' have?", "options": ["1 syllable", "2 syllables (CUSH-ion)", "3 syllables", "4 syllables"], "answer": 1, "audioId": "vq07_i04", "spokenText": "Item 4. Listen carefully: cushion, CUSH-ion. How many syllables does cushion have?", "hint1": "Clap while saying 'CUSH - ion'.", "hint2": "'Cushion' has 2 syllables with stress on the first beat: CUSH-ion.", "explanation": "'Cushion' has 2 syllables (CUSH-ion) with /sh/ in the middle."}]}, {"qNum": 8, "audioId": "vq08_head", "instruction": "Form (Unit 1): Build opposites with prefix un-.", "note": "Prefix un- means 'not' (e.g., kind -> unkind).", "items": [{"type": "mcq", "id": "vq8_1", "num": 1, "skillId": "V07", "image": "unfriendly.png", "text": "Add prefix 'un-' to mean 'not friendly or welcoming':", "options": ["unfriendly", "friendly", "unlucky", "untidy"], "answer": 0, "audioId": "vq08_i01", "spokenText": "Item 1. Add prefix un to mean not friendly or welcoming. a) unfriendly. b) friendly. c) unlucky. d) untidy.", "hint1": "Look at the grumpy 3D character turning away.", "hint2": "un + friendly = 'unfriendly'.", "explanation": "'Unfriendly' (un + friendly) means not friendly or welcoming."}, {"type": "mcq", "id": "vq8_2", "num": 2, "skillId": "V07", "image": "unkind.png", "text": "Which 'un-' word means 'not kind; rude or mean'?", "options": ["unusual", "unkind", "unlucky", "untidy"], "answer": 1, "audioId": "vq08_i02", "spokenText": "Item 2. Which un word means not kind, rude or mean? a) unusual. b) unkind. c) unlucky. d) untidy.", "hint1": "Start with the root word 'kind' and add 'un-'.", "hint2": "'Unkind' means not kind to others.", "explanation": "'Unkind' (un + kind) means not kind, rude, or mean."}, {"type": "mcq", "id": "vq8_3", "num": 3, "skillId": "V07", "image": "unlucky.png", "text": "Look at the broken umbrella in the rain. Which word fits?", "options": ["lucky", "unfriendly", "unlucky", "unkind"], "answer": 2, "audioId": "vq08_i03", "spokenText": "Item 3. Look at the broken umbrella in the rain. Which word means having bad luck? a) lucky. b) unfriendly. c) unlucky. d) unkind.", "hint1": "The opposite of 'lucky' adds the prefix 'un-'.", "hint2": "'Unlucky' means having bad luck.", "explanation": "'Unlucky' (un + lucky) means having bad luck."}, {"type": "mcq", "id": "vq8_4", "num": 4, "skillId": "V07", "image": "untidy.png", "text": "Look at the unmade bed and spilled backpack. It is ___.", "options": ["tidy", "untidy", "unusual", "unfriendly"], "answer": 1, "audioId": "vq08_i04", "spokenText": "Item 4. Look at the unmade bed and spilled backpack. Which word means not neat? a) tidy. b) untidy. c) unusual. d) unfriendly.", "hint1": "We want the opposite of 'tidy' (neat).", "hint2": "un + tidy = 'untidy' (not neat or organized).", "explanation": "'Untidy' (un + tidy) means not neat or organized."}, {"type": "mcq", "id": "vq8_5", "num": 5, "skillId": "V07", "image": "unusual.png", "text": "A purple spotted giraffe wearing boots is very ___!", "options": ["unusual", "unkind", "untidy", "unlucky"], "answer": 0, "audioId": "vq08_i05", "spokenText": "Item 5. A purple spotted giraffe wearing boots is very blank! a) unusual. b) unkind. c) untidy. d) unlucky.", "hint1": "Add 'un-' to 'usual' to mean 'rare or not normal'.", "hint2": "'Unusual' describes something strange or rarely seen.", "explanation": "'Unusual' (un + usual) means rare or different from normal."}]}, {"qNum": 9, "audioId": "vq09_head", "instruction": "Form (Units 1–2): Identify Word Class (Verb / Noun / Adv).", "note": "Check position: 'a/the + word' = Noun · action = Verb.", "items": [{"type": "mcq", "id": "vq9_1", "num": 1, "skillId": "V08", "image": "design.png", "text": "In 'I love the modern design of this house', 'design' is a ___.", "options": ["Noun (thing)", "Verb (action)", "Adverb", "Pronoun"], "answer": 0, "audioId": "vq09_i01", "spokenText": "Item 1. In 'I love the modern design of this house', design is a blank. a) Noun. b) Verb. c) Adverb. d) Pronoun.", "hint1": "Notice 'the modern ___' right before 'design'.", "hint2": "Words naming a thing after 'the + adjective' are Nouns.", "explanation": "After 'the modern', 'design' names a thing, so it is a Noun."}, {"type": "mcq", "id": "vq9_2", "num": 2, "skillId": "V08", "image": "screen.png", "text": "In 'The hall will screen a nature film tonight', 'screen' is a ___.", "options": ["Noun (thing)", "Verb (action)", "Adjective", "Adverb"], "answer": 1, "audioId": "vq09_i02", "spokenText": "Item 2. In 'The hall will screen a nature film tonight', screen is a blank. a) Noun. b) Verb. c) Adjective. d) Adverb.", "hint1": "Notice the helping verb 'will' right before 'screen'.", "hint2": "Here 'screen' means 'to show a movie', so it is a Verb.", "explanation": "After 'will', 'screen' means to show a film, so it acts as a Verb."}, {"type": "mcq", "id": "vq9_3", "num": 3, "skillId": "V08", "image": "corner.png", "text": "In 'Put the floor lamp in the corner', 'corner' is a ___.", "options": ["Verb (action)", "Adverb", "Noun (place/thing)", "Adjective"], "answer": 2, "audioId": "vq09_i03", "spokenText": "Item 3. In 'Put the floor lamp in the corner', corner is a blank. a) Verb. b) Adverb. c) Noun. d) Adjective.", "hint1": "Notice 'in the ___'—it names a spot where two walls meet.", "hint2": "After 'the', 'corner' names a place/thing, so it is a Noun.", "explanation": "'In the corner' names a place where two walls meet, so 'corner' is a Noun."}, {"type": "mcq", "id": "vq9_4", "num": 4, "skillId": "V08", "image": "ride.png", "text": "In 'That Ferris wheel is my favorite ride', 'ride' is a ___.", "options": ["Noun (thing)", "Verb (action)", "Adverb", "Preposition"], "answer": 0, "audioId": "vq09_i04", "spokenText": "Item 4. In 'That Ferris wheel is my favorite ride', ride is a blank. a) Noun. b) Verb. c) Adverb. d) Preposition.", "hint1": "Notice 'my favorite ___' describes an attraction at a fair.", "hint2": "'Ride' here names a fair attraction, so it is a Noun.", "explanation": "In 'my favorite ride', 'ride' names an amusement attraction, so it is a Noun."}, {"type": "mcq", "id": "vq9_5", "num": 5, "skillId": "V08", "image": "else.png", "text": "Which group contains ONLY Unit 2 Adverbs (extra/time/fact)?", "options": ["actually, else, instead, later", "fridge, oven, gate, key", "enormous, messy, tidy, funny", "architect, basement, shelf, screen"], "answer": 0, "audioId": "vq09_i05", "spokenText": "Item 5. Which group contains only Unit 2 adverbs? a) actually, else, instead, later. b) fridge, oven, gate, key. c) enormous, messy, tidy, funny. d) architect, basement, shelf, screen.", "hint1": "Eliminate nouns (fridge, architect) and adjectives (enormous, messy).", "hint2": "'Actually', 'else', 'instead', and 'later' are all Unit 2 Adverbs.", "explanation": "'Actually', 'else', 'instead', and 'later' are Unit 2 adverbs."}]}, {"qNum": 10, "audioId": "vq10_head", "instruction": "Spelling (Unit 1): Choose the correctly spelled word.", "note": "Check double letters and middle vowels carefully.", "items": [{"type": "mcq", "id": "vq10_1", "num": 1, "skillId": "V09", "image": "horrible.png", "text": "Choose the correct spelling (means 'very bad or awful'):", "options": ["horible", "horrible", "horrabel", "horreble"], "answer": 1, "audioId": "vq10_i01", "spokenText": "Item 1. Choose the correct spelling of horrible.", "hint1": "Remember the double 'r' in the middle.", "hint2": "Spell it in chunks: hor - ri - ble -> 'horrible'.", "explanation": "'Horrible' is spelled h-o-r-r-i-b-l-e (with double 'r' and '-ible')."}, {"type": "mcq", "id": "vq10_2", "num": 2, "skillId": "V09", "image": "messy.png", "text": "Choose the correct spelling (means 'scattered and dirty'):", "options": ["mesy", "massy", "messy", "messie"], "answer": 2, "audioId": "vq10_i02", "spokenText": "Item 2. Choose the correct spelling of messy.", "hint1": "It starts from the word 'mess' + 'y'.", "hint2": "Keep both 's' letters: m-e-s-s-y -> 'messy'.", "explanation": "'Messy' is spelled m-e-s-s-y (root 'mess' + '-y')."}, {"type": "mcq", "id": "vq10_3", "num": 3, "skillId": "V09", "image": "wonderful.png", "text": "Choose the correct spelling (means 'very good and joyful'):", "options": ["wonderful", "wonderfull", "wounderful", "wondreful"], "answer": 0, "audioId": "vq10_i03", "spokenText": "Item 3. Choose the correct spelling of wonderful.", "hint1": "The suffix '-ful' at the end always has ONLY ONE 'l'.", "hint2": "wonder + ful = 'wonderful'.", "explanation": "'Wonderful' is spelled w-o-n-d-e-r-f-u-l (one 'l' at the end)."}, {"type": "mcq", "id": "vq10_4", "num": 4, "skillId": "V09", "image": "interesting.png", "text": "Choose the correct spelling (means 'fun to learn about'):", "options": ["intresting", "interisting", "interesting", "enteresting"], "answer": 2, "audioId": "vq10_i04", "spokenText": "Item 4. Choose the correct spelling of interesting.", "hint1": "Build it from 'interest' + '-ing'.", "hint2": "Don't drop the middle 'e': in-ter-est-ing -> 'interesting'.", "explanation": "'Interesting' is spelled i-n-t-e-r-e-s-t-i-n-g."}]}, {"qNum": 11, "audioId": "vq11_head", "instruction": "Spelling (Unit 2): Choose the correctly spelled word.", "note": "Watch silent letters and vowel pairs carefully.", "items": [{"type": "mcq", "id": "vq11_1", "num": 1, "skillId": "V10", "image": "measurements.png", "text": "Choose the correct spelling (means 'exact size numbers'):", "options": ["mesurements", "measurements", "measurments", "meesurements"], "answer": 1, "audioId": "vq11_i01", "spokenText": "Item 1. Choose the correct spelling of measurements.", "hint1": "Keep the full root word 'measure' before adding '-ments'.", "hint2": "m-e-a-s-u-r-e + m-e-n-t-s = 'measurements'.", "explanation": "'Measurements' keeps 'ea' and the silent 'e' in 'measure': measurements."}, {"type": "mcq", "id": "vq11_2", "num": 2, "skillId": "V10", "image": "architect.png", "text": "Choose the correct spelling (means 'building designer'):", "options": ["arkitect", "architecht", "architect", "archetect"], "answer": 2, "audioId": "vq11_i02", "spokenText": "Item 2. Choose the correct spelling of architect.", "hint1": "It uses 'ch' for the /k/ sound and ends with '-tect'.", "hint2": "ar-chi-tect -> 'architect'.", "explanation": "'Architect' is spelled a-r-c-h-i-t-e-c-t."}, {"type": "mcq", "id": "vq11_3", "num": 3, "skillId": "V10", "image": "instead.png", "text": "Choose the correct spelling (means 'in place of another'):", "options": ["instead", "insted", "insteade", "enstead"], "answer": 0, "audioId": "vq11_i03", "spokenText": "Item 3. Choose the correct spelling of instead.", "hint1": "The short /e/ sound here is spelled 'ea' (like 'bread').", "hint2": "in + stead = 'instead'.", "explanation": "'Instead' is spelled i-n-s-t-e-a-d."}, {"type": "mcq", "id": "vq11_4", "num": 4, "skillId": "V10", "image": "actually.png", "text": "Choose the correct spelling (means 'in fact'):", "options": ["actualy", "actully", "actuallly", "actually"], "answer": 3, "audioId": "vq11_i04", "spokenText": "Item 4. Choose the correct spelling of actually.", "hint1": "Start with 'actual' + '-ly' (so it has double 'l').", "hint2": "ac-tu-al-ly -> 'actually'.", "explanation": "'Actually' is spelled a-c-t-u-a-l-l-y (actual + ly)."}]}, {"qNum": 12, "audioId": "vq12_head", "instruction": "Complete the Missing Letters: Look at each 3D picture.", "note": "Tap the missing letter tile or type it in [ ].", "subType": "ortho", "items": [{"type": "fill", "id": "vq12_1", "num": 1, "skillId": "V11", "image": "lucky.png", "text": "Having good fortune:  l [ ___ ] cky", "answer": ["u"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i01", "spokenText": "Item 1. Having good fortune: lucky. Write the missing letter.", "hint1": "Listen to the short vowel in 'luck' + 'y'.", "hint2": "The missing vowel is 'u' -> lucky.", "explanation": "'lucky' is spelled l-u-c-k-y."}, {"type": "fill", "id": "vq12_2", "num": 2, "skillId": "V11", "image": "tidy.png", "text": "Clean and neatly organized:  t [ ___ ] dy", "answer": ["i"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i02", "spokenText": "Item 2. Clean and neatly organized: tidy. Write the missing letter.", "hint1": "Listen to the long /ai/ vowel sound right after 't'.", "hint2": "The missing vowel is 'i' -> tidy.", "explanation": "'tidy' is spelled t-i-d-y."}, {"type": "fill", "id": "vq12_3", "num": 3, "skillId": "V11", "image": "funny.png", "text": "Makes people laugh:  f [ ___ ] nny", "answer": ["u"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i03", "spokenText": "Item 3. Makes people laugh: funny. Write the missing letter.", "hint1": "It starts with the word 'fun'.", "hint2": "The missing vowel is 'u' -> funny.", "explanation": "'funny' is spelled f-u-n-n-y."}, {"type": "fill", "id": "vq12_4", "num": 4, "skillId": "V11", "image": "gate.png", "text": "Outdoor fence door:  g [ ___ ] te", "answer": ["a"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i04", "spokenText": "Item 4. Outdoor fence door: gate. Write the missing letter.", "hint1": "Listen to the long vowel with magic 'e' in 'gate'.", "hint2": "The missing vowel is 'a' -> gate.", "explanation": "'gate' is spelled g-a-t-e."}, {"type": "fill", "id": "vq12_5", "num": 5, "skillId": "V11", "image": "shelf.png", "text": "Wall board for books:  sh [ ___ ] lf", "answer": ["e"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i05", "spokenText": "Item 5. Wall board for books: shelf. Write the missing letter.", "hint1": "Listen to the short vowel in 'sh-e-lf'.", "hint2": "The missing vowel is 'e' -> shelf.", "explanation": "'shelf' is spelled s-h-e-l-f."}, {"type": "fill", "id": "vq12_6", "num": 6, "skillId": "V11", "image": "later.png", "text": "At a time after now:  l [ ___ ] ter", "answer": ["a"], "lettersPool": ["a", "e", "i", "o", "u", "y"], "audioId": "vq12_i06", "spokenText": "Item 6. At a time after now: later. Write the missing letter.", "hint1": "It comes from the word 'late'.", "hint2": "The missing vowel is 'a' -> later.", "explanation": "'later' is spelled l-a-t-e-r."}]}, {"qNum": 13, "audioId": "vq13_head", "instruction": "Rearrange: Put the chips in order for each word.", "note": "Start with the yellow chip to build each definition.", "items": [{"type": "rearrange", "id": "vq13_1", "num": 1, "skillId": "V12", "image": "wifi.png", "text": "to the internet / *Wi-Fi* / connects / phones / .", "answer": "Wi-Fi connects phones to the internet.", "audioId": "vq13_i01", "spokenText": "Item 1. Rearrange to define Wi-Fi. Wi-Fi, connects, phones, to the internet.", "hint1": "Start with the yellow chip 'Wi-Fi', then add the action verb 'connects'.", "hint2": "Order: Wi-Fi -> connects -> phones -> to the internet.", "explanation": "Wi-Fi connects phones to the internet."}, {"type": "rearrange", "id": "vq13_2", "num": 2, "skillId": "V12", "image": "empty.png", "text": "nothing / *An empty jar* / inside / has / .", "answer": "An empty jar has nothing inside.", "audioId": "vq13_i02", "spokenText": "Item 2. Rearrange to define empty. An empty jar, has, nothing, inside.", "hint1": "Start with 'An empty jar', followed by the verb 'has'.", "hint2": "Order: An empty jar -> has -> nothing -> inside.", "explanation": "An empty jar has nothing inside."}, {"type": "rearrange", "id": "vq13_3", "num": 3, "skillId": "V12", "image": "take.png", "text": "an hour / *Baking* / will take / the cake / .", "answer": "Baking the cake will take an hour.", "audioId": "vq13_i03", "spokenText": "Item 3. Rearrange using the verb take. Baking, the cake, will take, an hour.", "hint1": "Start with 'Baking', then add 'the cake' as the full subject.", "hint2": "Order: Baking -> the cake -> will take -> an hour.", "explanation": "Baking the cake will take an hour."}, {"type": "rearrange", "id": "vq13_4", "num": 4, "skillId": "V12", "image": "fridge.png", "text": "food / *A fridge* / keeps / cold / .", "answer": "A fridge keeps food cold.", "audioId": "vq13_i04", "spokenText": "Item 4. Rearrange to define fridge. A fridge, keeps, food, cold.", "hint1": "Start with 'A fridge', then add the verb 'keeps'.", "hint2": "Order: A fridge -> keeps -> food -> cold.", "explanation": "A fridge keeps food cold."}, {"type": "rearrange", "id": "vq13_5", "num": 5, "skillId": "V12", "image": "oven.png", "text": "bakes / *An oven* / hot bread / and pizza / .", "answer": "An oven bakes hot bread and pizza.", "audioId": "vq13_i05", "spokenText": "Item 5. Rearrange to define oven. An oven, bakes, hot bread, and pizza.", "hint1": "Start with 'An oven', followed by the action 'bakes'.", "hint2": "Order: An oven -> bakes -> hot bread -> and pizza.", "explanation": "An oven bakes hot bread and pizza."}, {"type": "rearrange", "id": "vq13_6", "num": 6, "skillId": "V12", "image": "key.png", "text": "the front door / *A key* / unlocks / easily / .", "answer": "A key unlocks the front door easily.", "audioId": "vq13_i06", "spokenText": "Item 6. Rearrange to define key. A key, unlocks, the front door, easily.", "hint1": "Start with 'A key', then choose the verb 'unlocks'.", "hint2": "Order: A key -> unlocks -> the front door -> easily.", "explanation": "A key unlocks the front door easily."}]}]};
+const IS_STANDALONE = false;
+const EMBEDDED_ASSETS = {};
+</script>
+<script>
+(function() {
+  "use strict";
+
+  const META = BANK_DATA.meta || {};
+  const STORAGE_KEY = META.storageId || ("ajyal_qbank_" + (META.book || "en").toLowerCase().replace(/[^a-z0-9]+/g, "_") + "_v1");
+  let state = {
+    student: { name: "", cls: META.grade || "Grade 6", sec: "", date: new Date().toISOString().slice(0, 10) },
+    xp: 0,
+    streak: 0,
+    bestStreak: 0,
+    muted: false,
+    stepIdx: 0,
+    weakFilter: false,
+    aiKey: "",
+    aiVoice: "Kore",
+    items: {}
+  };
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+    if (saved && typeof saved === "object") {
+      state = Object.assign(state, saved);
+      state.items = saved.items || {};
+    }
+  } catch (e) {}
+
+  function persist() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function getItemState(id) {
+    if (!state.items[id]) {
+      state.items[id] = { attempts: 0, status: "pending", firstTry: false, hintsUsed: 0, userVal: null, wrongLog: [] };
+    }
+    return state.items[id];
+  }
+
+  // Asset Resolver (Standalone Base64 vs Hosted Relative Path)
+  function imgSrc(filename) {
+    if (IS_STANDALONE && EMBEDDED_ASSETS.images && EMBEDDED_ASSETS.images[filename]) {
+      return EMBEDDED_ASSETS.images[filename];
+    }
+    return "assets/images/" + filename;
+  }
+  function sfxSrc(filename) {
+    if (IS_STANDALONE && EMBEDDED_ASSETS.sfx && EMBEDDED_ASSETS.sfx[filename]) {
+      return EMBEDDED_ASSETS.sfx[filename];
+    }
+    return "assets/sfx/" + filename;
+  }
+  function motSrc(clipKey) {
+    if (EMBEDDED_ASSETS.motivational && EMBEDDED_ASSETS.motivational[clipKey]) {
+      return EMBEDDED_ASSETS.motivational[clipKey];
+    }
+    return "assets/motivational/" + clipKey + ".mp3";
+  }
+  function gifSrc(filename) {
+    if (IS_STANDALONE && EMBEDDED_ASSETS.gifs && EMBEDDED_ASSETS.gifs[filename]) {
+      return EMBEDDED_ASSETS.gifs[filename];
+    }
+    return IS_STANDALONE ? "" : ("assets/gifs/" + filename);
+  }
+
+  // ===== AUDIO & GOOGLE AI STUDIO TTS ENGINE =====
+  let activeAudio = null;
+  let activeListenBtn = null;
+  const geminiAudioCache = new Map();
+
+  function stopAllAudio() {
+    if (activeAudio) {
+      try { activeAudio.pause(); activeAudio.currentTime = 0; } catch (e) {}
+      activeAudio = null;
+    }
+    if (window.speechSynthesis) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    if (activeListenBtn) {
+      activeListenBtn.classList.remove("playing");
+      activeListenBtn = null;
+    }
+  }
+
+  function playSFX(type) {
+    if (state.muted) return;
+    const map = {
+      correct: "sfx_correct_ding.mp3",
+      wrong: "sfx_incorrect_buzz.mp3",
+      fanfare: "fanfare_outro.mp3"
+    };
+    const src = sfxSrc(map[type]);
+    if (!src) return;
+    try {
+      const a = new Audio(src);
+      a.volume = 0.45;
+      a.play().catch(() => {});
+    } catch (e) {}
+  }
+
+  function pcm16Base64ToWavUrl(b64, sampleRate = 24000) {
+    const bin = atob(b64);
+    const pcmLen = bin.length;
+    const buf = new ArrayBuffer(44 + pcmLen);
+    const view = new DataView(buf);
+    const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i)); };
+    writeStr(0, "RIFF");
+    view.setUint32(4, 36 + pcmLen, true);
+    writeStr(8, "WAVE");
+    writeStr(12, "fmt ");
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, "data");
+    view.setUint32(40, pcmLen, true);
+    const bytes = new Uint8Array(buf, 44);
+    for (let i = 0; i < pcmLen; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([buf], { type: "audio/wav" }));
+  }
+
+  async function speakViaGoogleAIStudio(text, toneInstruction) {
+    if (!state.aiKey || !state.aiKey.trim()) return false;
+    const cacheKey = state.aiVoice + "::" + text;
+    if (geminiAudioCache.has(cacheKey)) {
+      const a = new Audio(geminiAudioCache.get(cacheKey));
+      activeAudio = a;
+      await a.play();
+      return true;
+    }
+    const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=" + encodeURIComponent(state.aiKey.trim());
+    const promptText = toneInstruction ? (toneInstruction + ": " + text) : text;
+    const resp = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: promptText }] }],
+        generationConfig: {
+          responseModalities: ["AUDIO"],
+          speechConfig: {
+            voiceConfig: { prebuiltVoiceConfig: { voiceName: state.aiVoice || "Kore" } }
+          }
+        }
+      })
+    });
+    if (!resp.ok) throw new Error("Gemini TTS HTTP " + resp.status);
+    const data = await resp.json();
+    const inline = data.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+    if (!inline || !inline.data) throw new Error("No audio data");
+    const wavUrl = pcm16Base64ToWavUrl(inline.data, 24000);
+    geminiAudioCache.set(cacheKey, wavUrl);
+    const a = new Audio(wavUrl);
+    activeAudio = a;
+    await a.play();
+    return true;
+  }
+
+  function speakViaWebSpeech(text, onEnd) {
+    if (!window.speechSynthesis) { if (onEnd) onEnd(); return; }
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-GB";
+    u.rate = 0.95;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const pref = voices.find(v => /Sonia|Google UK English Female|Samantha|Daniel|Ava|Aria/i.test(v.name))
+              || voices.find(v => /^en[-_](GB|US)/i.test(v.lang));
+    if (pref) u.voice = pref;
+    u.onend = () => { if (onEnd) onEnd(); };
+    u.onerror = () => { if (onEnd) onEnd(); };
+    window.speechSynthesis.speak(u);
+  }
+
+  async function playMotivationalClip(clipKey, spokenText, tonePrompt) {
+    if (state.muted) return;
+    stopAllAudio();
+    if (state.aiKey && state.aiKey.trim()) {
+      try {
+        const ok = await speakViaGoogleAIStudio(spokenText, tonePrompt || "Say warmly and enthusiastically");
+        if (ok) return;
+      } catch (e) {}
+    }
+    const src = motSrc(clipKey);
+    if (src) {
+      try {
+        const a = new Audio(src);
+        activeAudio = a;
+        await a.play();
+        return;
+      } catch (e) {}
+    }
+    speakViaWebSpeech(spokenText);
+  }
+
+  window.playQuestionAudio = async function(btn, audioId, spokenText) {
+    if (activeListenBtn === btn && btn.classList.contains("playing")) {
+      stopAllAudio();
+      return;
+    }
+    stopAllAudio();
+    activeListenBtn = btn;
+    btn.classList.add("playing");
+    const finish = () => {
+      if (activeListenBtn === btn) {
+        btn.classList.remove("playing");
+        activeListenBtn = null;
+      }
+    };
+
+    if (state.aiKey && state.aiKey.trim()) {
+      try {
+        const ok = await speakViaGoogleAIStudio(spokenText, "Read clearly at a friendly English teacher pace");
+        if (ok && activeAudio) {
+          activeAudio.onended = finish;
+          return;
+        }
+      } catch (e) {}
+    }
+
+    if (!IS_STANDALONE && audioId) {
+      try {
+        const a = new Audio("assets/audio/" + audioId + ".mp3");
+        activeAudio = a;
+        a.onended = finish;
+        a.onerror = () => speakViaWebSpeech(spokenText, finish);
+        await a.play();
+        return;
+      } catch (e) {}
+    }
+    speakViaWebSpeech(spokenText, finish);
+  };
+
+  // ===== CONFETTI & VISUAL EFFECTS ENGINE =====
+  const canvas = document.getElementById("fxCanvas");
+  const ctx = canvas.getContext("2d");
+  let particles = [];
+  let animId = null;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+
+  function launchConfetti(count = 55) {
+    const colors = ["#039a79", "#f4c300", "#eb3c0b", "#0a1544", "#38bdf8", "#a855f7"];
+    const cx = window.innerWidth / 2;
+    const cy = window.innerHeight * 0.38;
+    for (let i = 0; i < count; i++) {
+      const angle = Math.random() * Math.PI * 2;
+      const speed = 4 + Math.random() * 9;
+      particles.push({
+        x: cx + (Math.random() - 0.5) * 140,
+        y: cy + (Math.random() - 0.5) * 60,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed - 4,
+        size: 6 + Math.random() * 6,
+        color: colors[i % colors.length],
+        rot: Math.random() * 360,
+        vrot: (Math.random() - 0.5) * 12,
+        life: 1
+      });
+    }
+    if (!animId) tickParticles();
+  }
+
+  function tickParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles = particles.filter(p => p.life > 0.02);
+    for (const p of particles) {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.28;
+      p.rot += p.vrot;
+      p.life -= 0.015;
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, p.life);
+      ctx.translate(p.x, p.y);
+      ctx.rotate((p.rot * Math.PI) / 180);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+      ctx.restore();
+    }
+    if (particles.length > 0) {
+      animId = requestAnimationFrame(tickParticles);
+    } else {
+      animId = null;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+  }
+
+  let toastTimer = null;
+  function showMotivationalToast(kind, title, msg, gifName, emoji) {
+    const el = document.getElementById("motToast");
+    const gifEl = document.getElementById("toastGif");
+    const emEl = document.getElementById("toastEmoji");
+    el.className = "show toast-" + kind;
+    document.getElementById("toastTitle").textContent = title;
+    document.getElementById("toastMsg").textContent = msg;
+    const gUrl = gifName ? gifSrc(gifName) : "";
+    if (gUrl) {
+      gifEl.onerror = () => { gifEl.style.display = "none"; emEl.style.display = "block"; emEl.textContent = emoji || "🌟"; };
+      gifEl.src = gUrl;
+      gifEl.style.display = "block";
+      emEl.style.display = "none";
+    } else {
+      gifEl.style.display = "none";
+      emEl.style.display = "block";
+      emEl.textContent = emoji || "🌟";
+    }
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 4600);
+  }
+
+  const PRAISE_FIRST = [
+    ["praise_1", "Outstanding Work! 🌟", "You nailed it on your very first try! (+10 XP)"],
+    ["praise_2", "Brilliant Job! 🏆", "Your English skills are shining bright today! (+10 XP)"],
+    ["praise_3", "Phenomenal Accuracy! 🚀", "Keep that awesome momentum going! (+10 XP)"],
+    ["praise_4", "Spot On! ⭐", "You understood the grammar and context like a star! (+10 XP)"],
+    ["praise_5", "Superb Thinking! 🎯", "That is 100% correct! (+10 XP)"]
+  ];
+  const PRAISE_PERSIST = [
+    ["praise_persist_1", "Great Persistence! 💪", "You used the clue wisely and got it right!"],
+    ["praise_persist_2", "Well Done! 🌟", "Never giving up is the secret to true mastery!"]
+  ];
+
+  // ===== RENDER INTERACTIVE QUESTION SECTIONS =====
+  const itemLookup = new Map();
+  let totalInteractiveCards = 0;
+
+  function esc(s) {
+    return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function renderAttemptDots(st) {
+    const used = st.attempts || 0;
+    const left = Math.max(0, 3 - used);
+    if (st.status === "correct") {
+      return `<span class="attempt-pill" style="background:#dcfce7;border-color:#86efac;color:#166534;">✓ Mastered (${used === 1 ? "1st Try!" : used + " tries"})</span>`;
+    }
+    if (st.status === "revealed") {
+      return `<span class="attempt-pill" style="background:#fee2e2;border-color:#fca5a5;color:#991b1b;">Answer Revealed (3/3 used)</span>`;
+    }
+    let dots = "";
+    for (let i = 0; i < 3; i++) {
+      dots += `<i class="dot ${i < left ? "" : "used"}"></i>`;
+    }
+    return `<span class="attempt-pill">${dots} <span>${left} left</span></span>`;
+  }
+
+  function buildListenBtn(audioId, spokenText, label = "Read") {
+    const safeSpoken = esc(spokenText).replace(/'/g, "&#39;");
+    return `<button type="button" class="listen-btn" onclick="playQuestionAudio(this, '${esc(audioId || "")}', '${safeSpoken}')">
+      <span>🔊 ${label}</span>
+      <span class="eq-bars"><i></i><i></i><i></i></span>
+    </button>`;
+  }
+
+  function resolveSectionPassage(q) {
+    if (q.passage) return { passage: q.passage, primary: q.passage.openOnFirst !== false };
+    if (q.passageRef != null) {
+      const ref = (BANK_DATA.questions || []).find(x => x.qNum === q.passageRef);
+      if (ref && ref.passage) return { passage: ref.passage, primary: false };
+    }
+    // Legacy compatibility: Q4 reuses Q3 passage, Q6 reuses Q5 passage
+    if (q.qNum === 4 || q.qNum === 6) {
+      const ref = (BANK_DATA.questions || []).find(x => x.qNum === (q.qNum === 4 ? 3 : 5));
+      if (ref && ref.passage) return { passage: ref.passage, primary: false };
+    }
+    return { passage: null, primary: false };
+  }
+
+  function isOrthoItem(q, it) {
+    return q.subType === "ortho" || Boolean(it.image) || q.qNum === 19;
+  }
+  function isWordBankSection(q) {
+    return q.subType === "wordbank" || Boolean(q.wordbank);
+  }
+  function isExpansionItem(q, it) {
+    return q.subType === "expansion" || Boolean(it.helper && it.helper.chips) || q.qNum === 18;
+  }
+
+  let selectedWbChip = null;
+
+  function renderAllQuestions() {
+    const container = document.getElementById("questionsContainer");
+    const jumpSel = document.getElementById("qJumpSelect");
+    let html = "";
+    let jumpOpts = `<option value="">📑 Jump to Question...</option>`;
+    totalInteractiveCards = 0;
+    itemLookup.clear();
+
+    for (const q of (BANK_DATA.questions || [])) {
+      if (q.isSkillsMap) continue;
+      jumpOpts += `<option value="qsec_${q.qNum}">Q${q.qNum} — ${esc((q.instruction || "").split(":")[0])}</option>`;
+
+      const qSpoken = `Question ${q.qNum}. ${q.instruction}`;
+      const { passage, primary } = resolveSectionPassage(q);
+      html += `<section class="q-section" id="qsec_${q.qNum}" data-qnum="${q.qNum}" data-open-passage="${primary ? "1" : "0"}">
+        <div class="qhead">
+          <span class="qbadge">Q${q.qNum}</span>
+          <div class="qins-wrap">
+            <div class="qins-top">
+              <div class="qins">${esc(q.instruction)}</div>
+              ${buildListenBtn(q.audioId, qSpoken, "Listen")}
+            </div>
+          </div>
+        </div>
+        ${q.note ? `<div class="qnote">${esc(q.note)}</div>` : ""}`;
+
+      if (passage) {
+        const pSpoken = `${passage.title}. ${passage.text}`;
+        html += `<details class="passage-card">
+          <summary>📖 Tap to show / hide the text</summary>
+          <div class="passage-head">
+            <div class="passage-title">📖 ${esc(passage.title)}</div>
+            ${buildListenBtn(passage.audioId, pSpoken, "Read Passage")}
+          </div>
+          <div class="passage-body">${esc(passage.text)}</div>
+        </details>`;
+      }
+
+      if (q.wordbank && q.wordbank.length) {
+        html += `<div class="wordbank-box" id="wbank_${q.qNum}">
+          <div class="wordbank-title">WORD BANK (Tap a word, then tap a blank [ ___ ] below)</div>
+          <div class="wordbank-chips">
+            ${q.wordbank.map(w => `<button type="button" class="wb-chip" data-word="${esc(w)}" onclick="selectWordBankChip(${q.qNum}, '${esc(w)}', this)">${esc(w)}</button>`).join("")}
+          </div>
+        </div>`;
+      }
+
+      for (const it of (q.items || [])) {
+        itemLookup.set(it.id, { q, it });
+        totalInteractiveCards++;
+        html += renderItemCard(q, it);
+      }
+
+      html += `</section>`;
+    }
+
+    jumpOpts += `<option value="diagnosticReportSection">📊 Final Diagnostic Report</option>`;
+    jumpSel.innerHTML = jumpOpts;
+    jumpSel.onchange = function() {
+      if (!this.value) return;
+      if (this.value.startsWith("qsec_")) {
+        const i = quizCards().findIndex(c => c.closest(".q-section").id === this.value);
+        if (i >= 0) { state.stepIdx = i; showQuiz(); }
+      } else {
+        scrollToReport();
+      }
+      this.value = "";
+    };
+
+    container.innerHTML = html;
+
+    for (const [id] of itemLookup.entries()) {
+      const st = getItemState(id);
+      if (st.status !== "pending" || st.attempts > 0 || st.hintsUsed > 0) {
+        refreshCardUI(id);
+      }
+    }
+  }
+
+  function renderItemCard(q, it) {
+    const st = getItemState(it.id);
+    const locked = st.status === "correct" || st.status === "revealed";
+    let bodyHtml = "";
+
+    if (it.type === "mcq") {
+      const stemFormatted = esc(it.text).replace(/_{3,}/g, '<span style="display:inline-block;min-width:65px;border-bottom:2px solid var(--navy);margin:0 4px;"></span>');
+      bodyHtml = `
+        <div class="item-top">
+          <div class="vocab-stem-row">
+            ${it.image ? `<img class="vocab-3d-thumb" src="${imgSrc((it.image || '').split('/').pop())}" alt="">` : ""}
+            <div class="item-stem-wrap">
+              <span class="item-num">${it.num}.</span>
+              <div class="item-stem">${stemFormatted}</div>
+            </div>
+          </div>
+          <div class="item-controls">
+            <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+            <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+            ${buildListenBtn(it.audioId, it.spokenText || it.text, "Read")}
+          </div>
+        </div>
+        <div class="opts-grid" id="opts_${it.id}">
+          ${it.options.map((opt, oi) => `
+            <button type="button" class="opt-btn" id="opt_${it.id}_${oi}" onclick="submitMCQ('${it.id}', ${oi})">
+              <span class="opt-let">${String.fromCharCode(97 + oi)})</span>
+              <span>${esc(opt)}</span>
+            </button>
+          `).join("")}
+        </div>`;
+    } else if (it.type === "tf") {
+      bodyHtml = `
+        <div class="tf-layout">
+          <div class="item-stem-wrap">
+            <span class="item-num">${it.num}.</span>
+            <div class="item-stem">${esc(it.text)}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="tf-bracket-box" id="tfbox_${it.id}">
+              <span>[</span>
+              <button type="button" class="tf-choice" id="tfT_${it.id}" onclick="submitTF('${it.id}', true)">True</button>
+              <button type="button" class="tf-choice" id="tfF_${it.id}" onclick="submitTF('${it.id}', false)">False</button>
+              <span>]</span>
+            </div>
+            <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+            <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+            ${buildListenBtn(it.audioId, it.spokenText || it.text, "Read")}
+          </div>
+        </div>`;
+    } else if (it.type === "match") {
+      const letters = it.right.map((_, ri) => String.fromCharCode(97 + ri));
+      bodyHtml = `
+        <div class="item-top">
+          <div class="item-stem-wrap">
+            <div class="item-stem" style="color:var(--navy);font-weight:700;">Choose the letters, then tap <strong>Check Match</strong>.</div>
+          </div>
+          <div class="item-controls">
+            <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+            <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+            ${buildListenBtn(it.audioId, it.spokenText || "Match Column A with Column B", "Read")}
+          </div>
+        </div>
+        <div class="match-table-wrap">
+          <table class="match-table">
+            <thead>
+              <tr>
+                <th style="width:42%">${esc(it.header_left || "Column (A)")}</th>
+                <th class="mid-col">${esc(it.header_mid || "Answer")}</th>
+                <th style="width:43%">${esc(it.header_right || "Column (B)")}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${it.left.map((lt, li) => `
+                <tr>
+                  <td><strong>${li + 1}.</strong> ${esc(lt)}</td>
+                  <td style="text-align:center;">
+                    <div class="match-bracket-wrap">
+                      <div class="match-bracket" id="mbrk_${it.id}_${li}">
+                        <span class="bracket-sym">[</span>
+                        <select class="match-select" id="msel_${it.id}_${li}" aria-label="Match for item ${li + 1}">
+                          <option value="">—</option>
+                          ${letters.map((L, idx) => `<option value="${idx}">${L}</option>`).join("")}
+                        </select>
+                        <span class="bracket-sym">]</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="match-right-item">
+                      <span class="match-let">${String.fromCharCode(97 + li)})</span> ${esc(it.right[li] || "")}
+                    </div>
+                  </td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="card-action-bar" style="padding-left:0;">
+          <button type="button" class="check-btn" id="chk_${it.id}" onclick="submitMatch('${it.id}')">✓ Check Match</button>
+        </div>`;
+    } else if (it.type === "rearrange") {
+      const rawParts = it.text.split(" / ").map(s => s.trim()).filter(Boolean);
+      const chunks = rawParts.filter(p => p !== "." && p !== "?");
+      const endPunct = rawParts.includes("?") ? "?" : ".";
+      bodyHtml = `
+        <div class="item-top">
+          <div class="vocab-stem-row">
+            ${it.image ? `<img class="vocab-3d-thumb" src="${imgSrc((it.image || '').split('/').pop())}" alt="">` : ""}
+            <div class="item-stem-wrap">
+              <span class="item-num">${it.num}.</span>
+              <div class="item-stem">Rearrange the chips to define this word:</div>
+            </div>
+          </div>
+          <div class="item-controls">
+            <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+            <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+            ${buildListenBtn(it.audioId, it.spokenText || it.text, "Read")}
+          </div>
+        </div>
+        <div class="rearrange-bank" id="rbank_${it.id}">
+          ${chunks.map((ch, ci) => {
+            const isStart = /^\*.*\*$|^_.*_$/.test(ch);
+            const clean = ch.replace(/^\*|\*$|^_|_$/g, "");
+            return `<button type="button" class="chunk-chip ${isStart ? "start-word-chip" : ""}" id="rchip_${it.id}_${ci}" data-clean="${esc(clean)}" data-isstart="${isStart ? "1" : "0"}" onclick="tapRearrangeChip('${it.id}', ${ci})">${esc(clean)}</button>`;
+          }).join("")}
+        </div>
+        <div class="rearrange-answer-line" id="rline_${it.id}" data-punct="${endPunct}">
+          <span class="rearrange-placeholder">Tap the phrase chips above to build your sentence here...</span>
+        </div>
+        <div class="card-action-bar">
+          <button type="button" class="check-btn" id="chk_${it.id}" onclick="submitRearrange('${it.id}')">✓ Check Sentence</button>
+          <button type="button" class="clear-btn" id="clr_${it.id}" onclick="clearRearrange('${it.id}')">↺ Clear</button>
+        </div>`;
+    } else if (it.type === "fill") {
+      if (isOrthoItem(q, it)) {
+        const imgFile = (it.image || "").split("/").pop();
+        const parts = it.text.split("[ ___ ]");
+        const lettersPool = it.lettersPool || ["a", "e", "i", "o", "u", "l", "r", "n"];
+        bodyHtml = `
+          <div class="item-top">
+            <div class="item-stem-wrap">
+              <span class="item-num">${it.num}.</span>
+              <div class="item-stem">Write the missing letter:</div>
+            </div>
+            <div class="item-controls">
+              <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+              <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+              ${buildListenBtn(it.audioId, it.spokenText || it.text, "Read")}
+            </div>
+          </div>
+          <div class="ortho-row">
+            <div>
+              <div class="ortho-word-display">
+                ${esc(parts[0])}
+                <span class="bracket-slot" id="slot_${it.id}_0">
+                  <span class="bracket-sym">[</span>
+                  <input type="text" maxlength="2" class="bracket-input char-input" id="finp_${it.id}_0" placeholder="?" autocomplete="off" autocapitalize="none" onkeydown="if(event.key==='Enter')submitFill('${it.id}')">
+                  <span class="bracket-sym">]</span>
+                </span>
+                ${esc(parts[1] || "")}
+              </div>
+              <div class="letter-tiles" style="padding-left:0;">
+                ${lettersPool.map(L => `<button type="button" class="letter-tile" onclick="tapOrthoLetter('${it.id}', '${L}')">${L}</button>`).join("")}
+              </div>
+            </div>
+            ${imgFile ? `<img class="ortho-img" src="${imgSrc(imgFile)}" alt="" onerror="this.style.display='none'">` : ""}
+          </div>
+          <div class="card-action-bar">
+            <button type="button" class="check-btn" id="chk_${it.id}" onclick="submitFill('${it.id}')">✓ Check Letter</button>
+          </div>`;
+      } else {
+        const segments = it.text.split("[ ___ ]");
+        const isWide = isExpansionItem(q, it);
+        const isWB = isWordBankSection(q);
+        let inlineHtml = "";
+        for (let si = 0; si < segments.length; si++) {
+          inlineHtml += esc(segments[si]);
+          if (si < segments.length - 1) {
+            inlineHtml += `<span class="bracket-slot" id="slot_${it.id}_${si}" onclick="handleBlankSlotTap('${it.id}', ${si}, ${q.qNum})">
+              <span class="bracket-sym">[</span>
+              <input type="text" class="bracket-input ${isWide ? "wide-input" : ""}" id="finp_${it.id}_${si}" placeholder="${isWB ? "tap or type..." : "type answer..."}" autocomplete="off" autocapitalize="none" onkeydown="if(event.key==='Enter')submitFill('${it.id}')">
+              <span class="bracket-sym">]</span>
+            </span>`;
+          }
+        }
+        let helperChipsHtml = "";
+        if (isWide && it.helper && it.helper.chips) {
+          helperChipsHtml = `<div style="margin:8px 0 4px 24px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+            <span style="font-size:12.5px;font-weight:700;color:var(--sec);">🧩 Quick Phrase Helper (tap to insert, or type your own!):</span>
+            ${it.helper.chips.map(ch => `<button type="button" class="wb-chip" style="padding:4px 11px;font-size:13px;min-height:32px;" onclick="appendExpansionChip('${it.id}', '${esc(ch)}')">+ ${esc(ch)}</button>`).join("")}
+          </div>`;
+        }
+        bodyHtml = `
+          <div class="item-top">
+            <div class="vocab-stem-row">
+              ${it.image ? `<img class="vocab-3d-thumb" src="${imgSrc((it.image || '').split('/').pop())}" alt="">` : ""}
+              <div class="item-stem-wrap">
+                ${isWB ? "" : `<span class="item-num">${it.num}.</span>`}
+                <div class="fill-prose" style="${isWB ? "padding-left:0;" : ""}">${inlineHtml}</div>
+              </div>
+            </div>
+            <div class="item-controls">
+              <span id="dots_${it.id}">${renderAttemptDots(st)}</span>
+              <button type="button" class="hint-btn" id="hbtn_${it.id}" onclick="triggerHint('${it.id}')" ${locked ? "disabled" : ""}>💡 Hint</button>
+              ${buildListenBtn(it.audioId, it.spokenText || it.text, "Read")}
+            </div>
+          </div>
+          ${helperChipsHtml}
+          <div class="card-action-bar">
+            <button type="button" class="check-btn" id="chk_${it.id}" onclick="submitFill('${it.id}')">✓ Check Answer</button>
+            ${isWide || isWB ? `<button type="button" class="clear-btn" id="clr_${it.id}" onclick="clearFillInputs('${it.id}', ${segments.length - 1})">↺ Clear</button>` : ""}
+          </div>`;
+      }
+    }
+
+    return `<div class="item-card" id="card_${it.id}">
+      ${bodyHtml}
+      <div class="hint-drawer" id="hint_${it.id}"></div>
+      <div class="explain-drawer" id="exp_${it.id}"></div>
+    </div>`;
+  }
+
+  // ===== INTERACTION HANDLERS & 3-ATTEMPT GRADING ENGINE =====
+  window.triggerHint = function(itemId, silent = false) {
+    const entry = itemLookup.get(itemId);
+    if (!entry) return;
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    st.hintsUsed = Math.min(2, (st.hintsUsed || 0) + 1);
+    persist();
+    const hBox = document.getElementById("hint_" + itemId);
+    if (st.hintsUsed === 1) {
+      hBox.innerHTML = `<strong>💡 Hint 1:</strong> ${esc(entry.it.hint1)} <button type="button" style="margin-left:8px;background:#fde68a;border:1px solid #d97706;border-radius:6px;padding:2px 8px;font-weight:700;cursor:pointer;font-size:12px;" onclick="triggerHint('${itemId}')">Need Deeper Hint?</button>`;
+    } else {
+      hBox.innerHTML = `<strong>💡 Hint 1:</strong> ${esc(entry.it.hint1)}<br><strong>🔑 Guided Hint 2:</strong> ${esc(entry.it.hint2)}`;
+    }
+    hBox.classList.add("open");
+    if (!silent) {
+      playMotivationalClip("hint_open", "Here is a smart hint to guide your thinking! " + (st.hintsUsed === 1 ? entry.it.hint1 : entry.it.hint2), "Say helpfully and warmly");
+    }
+    updateLiveAnalytics();
+  };
+
+  function handleCorrect(itemId) {
+    const st = getItemState(itemId);
+    st.status = "correct";
+    st.firstTry = (st.attempts === 1 && (st.hintsUsed || 0) === 0);
+    const gainedXP = st.attempts === 1 ? 10 : (st.attempts === 2 ? 7 : 4);
+    state.xp += gainedXP;
+    state.streak += 1;
+    if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+    persist();
+
+    playSFX("correct");
+    launchConfetti(state.streak >= 3 ? 80 : 45);
+
+    if (state.streak === 3) {
+      showMotivationalToast("ok", "🔥 3-in-a-Row Streak!", "Amazing! Three correct answers in a row! (+" + gainedXP + " XP)", "feedback_star.gif", "🔥");
+      playMotivationalClip("streak_3", "Amazing! Three correct answers in a row! You are on fire!");
+    } else if (state.streak >= 5 && state.streak % 5 === 0) {
+      showMotivationalToast("ok", "🚀 " + state.streak + "-Answer Super Streak!", "Unstoppable! What a superstar learner! (+" + gainedXP + " XP)", "feedback_correct.gif", "🏆");
+      playMotivationalClip("streak_5", "Unstoppable! Five in a row! What a superstar learner!");
+    } else if (st.attempts === 1) {
+      const pick = PRAISE_FIRST[Math.floor(Math.random() * PRAISE_FIRST.length)];
+      showMotivationalToast("ok", pick[1], pick[2], "feedback_correct.gif", "🌟");
+      playMotivationalClip(pick[0], pick[1] + " " + pick[2]);
+    } else {
+      const pick = PRAISE_PERSIST[Math.floor(Math.random() * PRAISE_PERSIST.length)];
+      showMotivationalToast("ok", pick[1], pick[2] + " (+" + gainedXP + " XP)", "feedback_correct.gif", "💪");
+      playMotivationalClip(pick[0], pick[1] + " " + pick[2]);
+    }
+
+    refreshCardUI(itemId);
+    updateLiveAnalytics();
+  }
+
+  function handleWrongAttempt(itemId, wrongSummary) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    state.streak = 0;
+    if (wrongSummary) st.wrongLog.push(wrongSummary);
+
+    const card = document.getElementById("card_" + itemId);
+    if (card) {
+      card.classList.remove("shake");
+      void card.offsetWidth;
+      card.classList.add("shake");
+    }
+    playSFX("wrong");
+
+    if (st.attempts >= 3) {
+      st.status = "revealed";
+      persist();
+      const revPick = Math.random() < 0.5 ? "reveal_1" : "reveal_2";
+      showMotivationalToast("reveal", "📖 Model Answer Revealed (3/3 Tries)", "Study the highlighted green answer and explanation carefully!", "feedback_retry.gif", "💡");
+      playMotivationalClip(revPick, "Nice effort! All three attempts are used. Review the green correct answer and explanation so you master it next time!");
+      refreshCardUI(itemId);
+    } else {
+      persist();
+      const hBox = document.getElementById("hint_" + itemId);
+      if (st.attempts === 1) {
+        st.hintsUsed = Math.max(st.hintsUsed || 0, 1);
+        hBox.innerHTML = `<strong>💡 Hint 1 (2 attempts remaining):</strong> ${esc(entry.it.hint1)}`;
+        hBox.classList.add("open");
+        const r1 = Math.random() < 0.5 ? "retry_1a" : "retry_1b";
+        showMotivationalToast("retry", "Good Try! Check Hint 1 💡", "Read the golden clue below — you have 2 attempts left!", "feedback_retry.gif", "💡");
+        playMotivationalClip(r1, "Good try! Check the golden hint below and give it another shot. You have two attempts left!");
+      } else if (st.attempts === 2) {
+        st.hintsUsed = 2;
+        hBox.innerHTML = `<strong>💡 Hint 1:</strong> ${esc(entry.it.hint1)}<br><strong>🔑 Guided Hint 2 (Final Attempt!):</strong> ${esc(entry.it.hint2)}`;
+        hBox.classList.add("open");
+        const r2 = Math.random() < 0.5 ? "retry_2a" : "retry_2b";
+        showMotivationalToast("retry", "Almost There! Final Attempt 🔑", "Use Guided Hint 2 carefully for your 3rd and final try!", "feedback_retry.gif", "🔑");
+        playMotivationalClip(r2, "Don't give up! Look closely at Hint Two—this is your third and final attempt!");
+      }
+      persist();
+      document.getElementById("dots_" + itemId).innerHTML = renderAttemptDots(st);
+    }
+    updateLiveAnalytics();
+  }
+
+  window.submitMCQ = function(itemId, optIdx) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    const btn = document.getElementById(`opt_${itemId}_${optIdx}`);
+    if (btn && btn.disabled) return;
+
+    st.attempts += 1;
+    st.userVal = optIdx;
+    if (optIdx === entry.it.answer) {
+      handleCorrect(itemId);
+    } else {
+      if (btn) {
+        btn.classList.add("opt-wrong");
+        btn.disabled = true;
+      }
+      handleWrongAttempt(itemId, `Chose "${entry.it.options[optIdx]}"`);
+    }
+  };
+
+  window.submitTF = function(itemId, val) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+
+    st.attempts += 1;
+    st.userVal = val;
+    if (val === entry.it.answer) {
+      handleCorrect(itemId);
+    } else {
+      const wrongBtn = document.getElementById((val ? "tfT_" : "tfF_") + itemId);
+      if (wrongBtn) wrongBtn.classList.add("tf-wrong");
+      handleWrongAttempt(itemId, `Selected ${val ? "True" : "False"}`);
+    }
+  };
+
+  window.submitMatch = function(itemId) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+
+    const ans = entry.it.answer;
+    const vals = [];
+    let anyEmpty = false;
+    for (let i = 0; i < ans.length; i++) {
+      const sel = document.getElementById(`msel_${itemId}_${i}`);
+      if (!sel || sel.value === "") anyEmpty = true;
+      vals.push(sel && sel.value !== "" ? parseInt(sel.value, 10) : -1);
+    }
+    if (anyEmpty) {
+      showMotivationalToast("retry", "Complete All Brackets [ ]", "Please choose a letter for every row first!", "", "✏️");
+      return;
+    }
+
+    st.attempts += 1;
+    st.userVal = vals;
+    let allRight = true;
+    for (let i = 0; i < ans.length; i++) {
+      const brk = document.getElementById(`mbrk_${itemId}_${i}`);
+      const sel = document.getElementById(`msel_${itemId}_${i}`);
+      if (vals[i] === ans[i]) {
+        brk.classList.remove("locked-wrong");
+        brk.classList.add("locked-ok");
+        sel.disabled = true;
+      } else {
+        allRight = false;
+        brk.classList.add("locked-wrong");
+      }
+    }
+    if (allRight) handleCorrect(itemId);
+    else handleWrongAttempt(itemId, "Mismatched pairs in table");
+  };
+
+  const rearrangeOrders = new Map();
+
+  window.tapRearrangeChip = function(itemId, chipIdx) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    const order = rearrangeOrders.get(itemId) || [];
+    if (order.includes(chipIdx)) return;
+    order.push(chipIdx);
+    rearrangeOrders.set(itemId, order);
+    renderRearrangeLine(itemId);
+  };
+
+  window.removePlacedChip = function(itemId, posIdx) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    const order = rearrangeOrders.get(itemId) || [];
+    order.splice(posIdx, 1);
+    rearrangeOrders.set(itemId, order);
+    renderRearrangeLine(itemId);
+  };
+
+  window.clearRearrange = function(itemId) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    rearrangeOrders.set(itemId, []);
+    renderRearrangeLine(itemId);
+  };
+
+  function renderRearrangeLine(itemId) {
+    const order = rearrangeOrders.get(itemId) || [];
+    const bank = document.getElementById("rbank_" + itemId);
+    const line = document.getElementById("rline_" + itemId);
+    if (!bank || !line) return;
+    bank.querySelectorAll(".chunk-chip").forEach((btn, idx) => btn.classList.toggle("placed", order.includes(idx)));
+    if (order.length === 0) {
+      line.innerHTML = `<span class="rearrange-placeholder">Tap the phrase chips above to build your sentence here...</span>`;
+      return;
+    }
+    const punct = line.getAttribute("data-punct") || ".";
+    line.innerHTML = order.map((chipIdx, pos) => {
+      const srcBtn = document.getElementById(`rchip_${itemId}_${chipIdx}`);
+      const txt = srcBtn ? srcBtn.getAttribute("data-clean") : "";
+      const isStart = srcBtn && srcBtn.getAttribute("data-isstart") === "1";
+      return `<button type="button" class="placed-chip ${isStart ? "start-placed" : ""}" onclick="removePlacedChip('${itemId}', ${pos})" title="Tap to remove">${esc(txt)} ✕</button>`;
+    }).join("") + `<strong style="font-size:18px;color:var(--navy);margin-left:3px;">${punct}</strong>`;
+  }
+
+  function normSent(s) {
+    return String(s || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  window.submitRearrange = function(itemId) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+
+    const bank = document.getElementById("rbank_" + itemId);
+    const totalChips = bank ? bank.querySelectorAll(".chunk-chip").length : 0;
+    const order = rearrangeOrders.get(itemId) || [];
+    if (order.length < totalChips) {
+      showMotivationalToast("retry", "Place All Phrase Chips", "Tap all " + totalChips + " phrase parts to form a complete sentence first!", "", "🧩");
+      return;
+    }
+    const built = order.map(ci => document.getElementById(`rchip_${itemId}_${ci}`).getAttribute("data-clean")).join(" ");
+    st.attempts += 1;
+    st.userVal = built;
+    if (normSent(built) === normSent(entry.it.answer)) handleCorrect(itemId);
+    else handleWrongAttempt(itemId, `Ordered as: "${built}"`);
+  };
+
+  window.selectWordBankChip = function(qNum, word, btnEl) {
+    document.querySelectorAll(`#wbank_${qNum} .wb-chip`).forEach(b => b.classList.remove("selected"));
+    if (selectedWbChip && selectedWbChip.btnEl === btnEl) {
+      selectedWbChip = null;
+      return;
+    }
+    btnEl.classList.add("selected");
+    selectedWbChip = { qNum, word, btnEl };
+  };
+
+  window.handleBlankSlotTap = function(itemId, slotIdx, qNum) {
+    if (!selectedWbChip || selectedWbChip.qNum !== qNum) return;
+    const inp = document.getElementById(`finp_${itemId}_${slotIdx}`);
+    if (inp && !inp.disabled) {
+      inp.value = selectedWbChip.word;
+      selectedWbChip.btnEl.classList.remove("selected");
+      selectedWbChip = null;
+      syncWordBankUsedState(qNum, itemId);
+    }
+  };
+
+  function syncWordBankUsedState(qNum, itemId) {
+    const entry = itemLookup.get(itemId);
+    if (!entry) return;
+    const count = Array.isArray(entry.it.answer) ? entry.it.answer.length : 1;
+    const usedWords = new Set();
+    for (let i = 0; i < count; i++) {
+      const inp = document.getElementById(`finp_${itemId}_${i}`);
+      if (inp && inp.value.trim()) usedWords.add(inp.value.trim().toLowerCase());
+    }
+    document.querySelectorAll(`#wbank_${qNum} .wb-chip`).forEach(b => {
+      b.classList.toggle("used", usedWords.has((b.getAttribute("data-word") || "").toLowerCase()));
+    });
+  }
+
+  window.tapOrthoLetter = function(itemId, letter) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    const inp = document.getElementById(`finp_${itemId}_0`);
+    if (inp && !inp.disabled) { inp.value = letter; inp.focus(); }
+  };
+
+  window.appendExpansionChip = function(itemId, phrase) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    const inp = document.getElementById(`finp_${itemId}_0`);
+    if (inp && !inp.disabled) {
+      const cur = inp.value.trim();
+      inp.value = cur ? (cur + " " + phrase) : phrase;
+    }
+  };
+
+  window.clearFillInputs = function(itemId, count) {
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+    for (let i = 0; i < count; i++) {
+      const inp = document.getElementById(`finp_${itemId}_${i}`);
+      if (inp && !inp.disabled) {
+        inp.value = "";
+        document.getElementById(`slot_${itemId}_${i}`)?.classList.remove("slot-err");
+      }
+    }
+    const entry = itemLookup.get(itemId);
+    if (entry && isWordBankSection(entry.q)) syncWordBankUsedState(entry.q.qNum, itemId);
+  };
+
+  window.submitFill = function(itemId) {
+    const entry = itemLookup.get(itemId);
+    const st = getItemState(itemId);
+    if (st.status === "correct" || st.status === "revealed") return;
+
+    const answers = Array.isArray(entry.it.answer) ? entry.it.answer : [entry.it.answer];
+    const userInputs = [];
+    let anyBlank = false;
+    for (let i = 0; i < answers.length; i++) {
+      const inp = document.getElementById(`finp_${itemId}_${i}`);
+      const val = inp ? inp.value.trim() : "";
+      if (!val) anyBlank = true;
+      userInputs.push(val);
+    }
+    if (anyBlank) {
+      showMotivationalToast("retry", "Fill In the Bracket [ ]", "Please type or tap an answer inside every blank first!", "", "✍️");
+      return;
+    }
+
+    st.attempts += 1;
+    st.userVal = userInputs;
+
+    let allRight = true;
+    for (let i = 0; i < answers.length; i++) {
+      const slot = document.getElementById(`slot_${itemId}_${i}`);
+      const inp = document.getElementById(`finp_${itemId}_${i}`);
+      const expected = normSent(answers[i]);
+      const actual = normSent(userInputs[i]);
+      let isMatch = (actual === expected);
+
+      if (!isMatch && entry.it.helper && entry.it.helper.acceptedPatterns) {
+        const wordsCount = actual.split(" ").filter(Boolean).length;
+        const patOk = entry.it.helper.acceptedPatterns.some(rx => new RegExp(rx, "i").test(actual));
+        const forbidWill = entry.it.helper.forbidWill || (entry.q.qNum === 18 && entry.it.num === 2);
+        const noWillAfterIf = forbidWill ? !/\bwill\b/i.test(actual) : true;
+        if (wordsCount >= 3 && patOk && noWillAfterIf) isMatch = true;
+      }
+
+      if (isMatch) {
+        slot?.classList.remove("slot-err");
+        slot?.classList.add("slot-ok");
+        if (inp) inp.disabled = true;
+      } else {
+        allRight = false;
+        slot?.classList.add("slot-err");
+      }
+    }
+
+    if (allRight) handleCorrect(itemId);
+    else handleWrongAttempt(itemId, `Typed: "${userInputs.join(", ")}"`);
+  };
+
+  function refreshCardUI(itemId) {
+    const entry = itemLookup.get(itemId);
+    if (!entry) return;
+    const { q, it } = entry;
+    const st = getItemState(itemId);
+    const card = document.getElementById("card_" + itemId);
+    const dots = document.getElementById("dots_" + itemId);
+    const hbtn = document.getElementById("hbtn_" + itemId);
+    const exp = document.getElementById("exp_" + itemId);
+    if (dots) dots.innerHTML = renderAttemptDots(st);
+
+    const locked = (st.status === "correct" || st.status === "revealed");
+    if (!locked) return;
+
+    card.classList.toggle("state-correct", st.status === "correct");
+    card.classList.toggle("state-revealed", st.status === "revealed");
+    if (hbtn) hbtn.disabled = true;
+
+    const prefix = st.status === "correct"
+      ? `<strong>✅ Correct!</strong> `
+      : `<strong>🔑 Correct Answer Revealed (3/3 Attempts Used):</strong> `;
+    exp.className = "explain-drawer open " + (st.status === "revealed" ? "revealed-mode" : "");
+    exp.innerHTML = prefix + esc(it.explanation);
+
+    if (it.type === "mcq") {
+      it.options.forEach((_, oi) => {
+        const b = document.getElementById(`opt_${itemId}_${oi}`);
+        if (!b) return;
+        b.disabled = true;
+        if (oi === it.answer) b.classList.add("opt-correct");
+      });
+    } else if (it.type === "tf") {
+      const tB = document.getElementById("tfT_" + itemId);
+      const fB = document.getElementById("tfF_" + itemId);
+      if (tB) { tB.disabled = true; if (it.answer === true) tB.classList.add("tf-correct"); }
+      if (fB) { fB.disabled = true; if (it.answer === false) fB.classList.add("tf-correct"); }
+    } else if (it.type === "match") {
+      it.answer.forEach((ansIdx, li) => {
+        const sel = document.getElementById(`msel_${itemId}_${li}`);
+        const brk = document.getElementById(`mbrk_${itemId}_${li}`);
+        if (sel) { sel.value = String(ansIdx); sel.disabled = true; }
+        if (brk) { brk.classList.remove("locked-wrong"); brk.classList.add("locked-ok"); }
+      });
+      const chk = document.getElementById("chk_" + itemId);
+      if (chk) chk.disabled = true;
+    } else if (it.type === "rearrange") {
+      const line = document.getElementById("rline_" + itemId);
+      if (line) {
+        line.innerHTML = `<span style="color:var(--emerald-dark);font-weight:800;font-size:16px;">✓ ${esc(it.answer)}</span>`;
+      }
+      document.querySelectorAll(`#rbank_${itemId} .chunk-chip`).forEach(b => b.disabled = true);
+      document.getElementById("chk_" + itemId)?.setAttribute("disabled", "true");
+      document.getElementById("clr_" + itemId)?.setAttribute("disabled", "true");
+    } else if (it.type === "fill") {
+      const answers = Array.isArray(it.answer) ? it.answer : [it.answer];
+      answers.forEach((ansText, si) => {
+        const inp = document.getElementById(`finp_${itemId}_${si}`);
+        const slot = document.getElementById(`slot_${itemId}_${si}`);
+        if (inp) {
+          if (st.status === "revealed" || !inp.value.trim()) inp.value = ansText;
+          inp.disabled = true;
+        }
+        if (slot) { slot.classList.remove("slot-err"); slot.classList.add("slot-ok"); }
+      });
+      document.getElementById("chk_" + itemId)?.setAttribute("disabled", "true");
+      document.getElementById("clr_" + itemId)?.setAttribute("disabled", "true");
+      if (isWordBankSection(q)) syncWordBankUsedState(q.qNum, itemId);
+    }
+  }
+
+  // ===== REAL-TIME ANALYTICS & PURE-ENGLISH DIAGNOSTIC REPORT ENGINE =====
+  function computeDiagnostics() {
+    let completedCards = 0, firstTryCards = 0, totalHints = 0, totalReveals = 0, earnedPoints = 0, maxPoints = 0;
+
+    const skillStats = new Map();
+    for (const sk of (BANK_DATA.skills || [])) {
+      skillStats.set(sk.id, {
+        skill: sk, totalWeight: 0, earnedWeight: 0, firstTryWeight: 0,
+        attemptedItems: 0, totalItems: 0, revealedItems: [], multiAttemptItems: [], unattemptedItems: []
+      });
+    }
+
+    for (const [id, { q, it }] of itemLookup.entries()) {
+      const st = getItemState(id);
+      const skStat = skillStats.get(it.skillId);
+      if (!skStat) continue;
+      let weight = 1;
+      if (it.type === "match") weight = it.answer.length;
+      else if (it.type === "fill" && Array.isArray(it.answer)) weight = it.answer.length;
+
+      maxPoints += weight;
+      skStat.totalWeight += weight;
+      skStat.totalItems += 1;
+      totalHints += (st.hintsUsed || 0);
+
+      const labelRef = `Q${q.qNum}.${it.num}`;
+
+      if (st.status === "correct") {
+        completedCards += 1;
+        skStat.attemptedItems += 1;
+        const factor = st.attempts === 1 ? 1.0 : (st.attempts === 2 ? 0.75 : 0.5);
+        earnedPoints += weight * factor;
+        skStat.earnedWeight += weight * factor;
+        if (st.firstTry) {
+          firstTryCards += 1;
+          skStat.firstTryWeight += weight;
+        } else {
+          skStat.multiAttemptItems.push(`${labelRef} (${st.attempts} tries${st.hintsUsed ? ", hint used" : ""})`);
+        }
+      } else if (st.status === "revealed") {
+        completedCards += 1;
+        totalReveals += 1;
+        skStat.attemptedItems += 1;
+        skStat.revealedItems.push(labelRef);
+      } else {
+        if (st.attempts > 0) skStat.attemptedItems += 1;
+        skStat.unattemptedItems.push(labelRef);
+      }
+    }
+
+    return {
+      completedCards, totalCards: totalInteractiveCards, firstTryCards,
+      totalHints, totalReveals,
+      earnedPoints: Math.round(earnedPoints * 10) / 10, maxPoints, skillStats
+    };
+  }
+
+  function updateLiveAnalytics() {
+    const diag = computeDiagnostics();
+    const totalSkills = (BANK_DATA.skills || []).length;
+
+    document.getElementById("tbProgText").textContent = `${diag.completedCards} / ${diag.totalCards}`;
+    const pctDone = diag.totalCards ? Math.round((diag.completedCards / diag.totalCards) * 100) : 0;
+    document.getElementById("tbProgFill").style.width = pctDone + "%";
+    document.getElementById("tbXP").textContent = state.xp;
+    document.getElementById("tbStreak").textContent = state.streak;
+
+    const roadmapBody = document.getElementById("liveRoadmapBody");
+    let rmHtml = "", masteredCount = 0;
+    const strengths = [], weaknesses = [], actionSteps = [];
+    let detailRowsHtml = "";
+    const domainAgg = new Map();
+
+    for (const sk of (BANK_DATA.skills || [])) {
+      const st = diag.skillStats.get(sk.id);
+      const pct = st.totalWeight ? Math.round((st.earnedWeight / st.totalWeight) * 100) : 0;
+      const allDone = st.unattemptedItems.length === 0;
+      const anyDone = st.attemptedItems > 0;
+
+      if (!domainAgg.has(sk.domain)) domainAgg.set(sk.domain, { earned: 0, total: 0 });
+      const dObj = domainAgg.get(sk.domain);
+      dObj.earned += st.earnedWeight;
+      dObj.total += st.totalWeight;
+
+      let badgeHtml = `<span class="badge-pending">Not Started</span>`;
+      let whyAnalysis = "";
+
+      if (anyDone) {
+        if (pct >= 80 && allDone) {
+          masteredCount++;
+          badgeHtml = `<span class="badge-mastered">✓ MASTERED (${pct}%)</span>`;
+          whyAnalysis = `Strong mastery demonstrated! Achieved ${pct}% accuracy across ${sk.questions}${st.multiAttemptItems.length ? " (minor self-correction on " + st.multiAttemptItems.join(", ") + ")" : " with confident first-attempt accuracy"}.`;
+          strengths.push({ pct, html: `<strong>${esc(sk.name)} (${pct}% — Mastered):</strong> Accurate command of ${esc(sk.masteryGoal.toLowerCase())}` });
+        } else if (pct >= 60 && allDone) {
+          badgeHtml = `<span class="badge-developing">◐ DEVELOPING (${pct}%)</span>`;
+          const issues = [];
+          if (st.revealedItems.length) issues.push(`exhausted all 3 attempts on ${st.revealedItems.join(", ")}`);
+          if (st.multiAttemptItems.length) issues.push(`needed multiple tries/hints on ${st.multiAttemptItems.join(", ")}`);
+          whyAnalysis = `<strong>Why Not Fully Mastered:</strong> ${esc(sk.defaultWhyWeak)} Specifically, student ${issues.join(" and ")}.`;
+          weaknesses.push({ pct, sk, html: `<strong>${esc(sk.name)} (${pct}% — Developing):</strong> ${esc(sk.defaultWhyWeak)} <em>(Review items: ${[...st.revealedItems, ...st.multiAttemptItems].join(", ")})</em>` });
+          actionSteps.push({ pct, sk });
+        } else if (!allDone) {
+          badgeHtml = `<span class="badge-developing">⏳ In Progress (${st.totalItems - st.unattemptedItems.length}/${st.totalItems})</span>`;
+          const partialIssues = [];
+          if (st.revealedItems.length) partialIssues.push(`missed ${st.revealedItems.join(", ")} after 3 tries (${sk.defaultWhyWeak})`);
+          if (st.multiAttemptItems.length) partialIssues.push(`needed retries on ${st.multiAttemptItems.join(", ")}`);
+          whyAnalysis = partialIssues.length
+            ? `<strong>In Progress — Early Error Pattern:</strong> ${partialIssues.join("; ")}. Complete remaining items (${st.unattemptedItems.slice(0, 4).join(", ")}) for final mastery verdict.`
+            : `In progress (${pct}% so far). Complete ${st.unattemptedItems.slice(0, 4).join(", ")} to confirm mastery.`;
+          if (st.revealedItems.length > 0) {
+            weaknesses.push({ pct, sk, html: `<strong>${esc(sk.name)} (Needs Attention):</strong> Answer revealed after 3 attempts on ${st.revealedItems.join(", ")}. <em>Reason:</em> ${esc(sk.defaultWhyWeak)}` });
+            actionSteps.push({ pct, sk });
+          }
+        } else {
+          badgeHtml = `<span class="badge-notmastered">✗ NOT MASTERED (${pct}%)</span>`;
+          const failRefs = [...st.revealedItems, ...st.multiAttemptItems].join(", ");
+          whyAnalysis = `<strong>Why Not Mastered:</strong> ${esc(sk.defaultWhyWeak)} Student struggled on ${failRefs || sk.questions}, requiring answer reveals or repeated hints.`;
+          weaknesses.push({ pct, sk, html: `<strong>${esc(sk.name)} (${pct}% — Not Mastered):</strong> ${esc(sk.defaultWhyWeak)} <em>(Affected items: ${failRefs})</em>` });
+          actionSteps.push({ pct, sk });
+        }
+      } else {
+        whyAnalysis = `Not yet attempted (${sk.questions}). Complete this section to evaluate mastery of: ${esc(sk.masteryGoal)}`;
+      }
+
+      rmHtml += `<tr>
+        <td><strong>${esc(sk.unit)}</strong></td>
+        <td><strong>${esc(sk.name)}</strong><div style="font-size:12px;color:var(--sec);">${esc(sk.masteryGoal)}</div></td>
+        <td style="color:var(--crimson);font-weight:700;">${esc(sk.questions)}</td>
+        <td><strong>${Math.round(st.earnedWeight * 10) / 10} / ${st.totalWeight}</strong></td>
+        <td>${badgeHtml}</td>
+      </tr>`;
+
+      detailRowsHtml += `<tr>
+        <td><strong>${esc(sk.name)}</strong><div style="font-size:12px;color:var(--sec);">${esc(sk.unit)} · ${esc(sk.questions)}</div></td>
+        <td>${badgeHtml}</td>
+        <td><strong>${anyDone ? pct + "%" : "—"}</strong></td>
+        <td style="font-size:13px;line-height:1.45;">${whyAnalysis}</td>
+      </tr>`;
+    }
+
+    roadmapBody.innerHTML = rmHtml;
+    document.getElementById("repDetailedTableBody").innerHTML = detailRowsHtml;
+
+    const sName = (state.student.name || "").trim() || "Student";
+    const sClass = (state.student.cls || META.grade || "").trim();
+    const sSec = (state.student.sec || "").trim();
+    document.getElementById("repStudentLine").textContent =
+      `Student: ${sName}  |  Class: ${sClass}${sSec ? " (" + sSec + ")" : ""}  |  Date: ${state.student.date || ""}  |  Completed: ${diag.completedCards}/${diag.totalCards} items`;
+
+    const overallPct = diag.maxPoints ? Math.round((diag.earnedPoints / diag.maxPoints) * 100) : 0;
+    const firstTryPct = diag.completedCards ? Math.round((diag.firstTryCards / diag.completedCards) * 100) : 0;
+
+    document.getElementById("kpiAccuracy").textContent = diag.completedCards ? (firstTryPct + "%") : "0%";
+    document.getElementById("kpiFinalScore").textContent = `${diag.earnedPoints} / ${diag.maxPoints} (${overallPct}%)`;
+    document.getElementById("kpiMasteredSkills").textContent = `${masteredCount} / ${totalSkills}`;
+    document.getElementById("kpiHintsReveals").textContent = `${diag.totalHints} / ${diag.totalReveals}`;
+
+    const verdictEl = document.getElementById("repOverallVerdict");
+    if (diag.completedCards === 0) {
+      verdictEl.className = "rep-verdict-pill verdict-developing";
+      verdictEl.textContent = "AWAITING RESPONSES";
+    } else if (diag.completedCards < diag.totalCards) {
+      const liveAttemptedPct = computeAttemptedAccuracyPct();
+      verdictEl.className = "rep-verdict-pill " + (liveAttemptedPct >= 80 ? "verdict-mastered" : (liveAttemptedPct >= 60 ? "verdict-developing" : "verdict-notmastered"));
+      verdictEl.textContent = `IN PROGRESS (${diag.completedCards}/${diag.totalCards}) · Current Pace: ${liveAttemptedPct >= 80 ? "MASTERED" : (liveAttemptedPct >= 60 ? "DEVELOPING" : "NEEDS SUPPORT")}`;
+    } else if (overallPct >= 80) {
+      verdictEl.className = "rep-verdict-pill verdict-mastered";
+      verdictEl.textContent = `✓ OVERALL STATUS: MASTERED (${overallPct}%)`;
+    } else if (overallPct >= 60) {
+      verdictEl.className = "rep-verdict-pill verdict-developing";
+      verdictEl.textContent = `◐ PARTIALLY MASTERED — DEVELOPING (${overallPct}%)`;
+    } else {
+      verdictEl.className = "rep-verdict-pill verdict-notmastered";
+      verdictEl.textContent = `✗ NOT YET MASTERED — INTERVENTION REQUIRED (${overallPct}%)`;
+    }
+
+    document.getElementById("domainBarsContainer").innerHTML = Array.from(domainAgg.entries()).map(([dName, dVal]) => {
+      const dp = dVal.total ? Math.round((dVal.earned / dVal.total) * 100) : 0;
+      let color = "#dc2626", label = "Not Mastered";
+      if (dp >= 80) { color = "#0d5c46"; label = "Mastered (A)"; }
+      else if (dp >= 65) { color = "#1d4ed8"; label = "Developing (B)"; }
+      else if (dp >= 50) { color = "#ea580c"; label = "Emerging (C)"; }
+      return `<div class="domain-row">
+        <div class="domain-name">${esc(dName)}</div>
+        <div class="domain-track"><div class="domain-fill" style="width:${dp}%;background:${color};"></div></div>
+        <div class="domain-grade" style="color:${color};">${dp}% · ${label}</div>
+      </div>`;
+    }).join("");
+
+    const strEl = document.getElementById("repStrengthsList");
+    if (strengths.length > 0) {
+      strengths.sort((a, b) => b.pct - a.pct);
+      strEl.innerHTML = strengths.map(s => `<li>${s.html}</li>`).join("");
+    } else {
+      strEl.innerHTML = `<li>Complete skill sections with ≥80% accuracy to unlock your mastered strengths profile!</li>`;
+    }
+
+    const wkEl = document.getElementById("repWeaknessesList");
+    if (weaknesses.length > 0) {
+      weaknesses.sort((a, b) => a.pct - b.pct);
+      wkEl.innerHTML = weaknesses.map(w => `<li>${w.html}</li>`).join("");
+    } else if (diag.completedCards === diag.totalCards) {
+      wkEl.innerHTML = `<li style="color:#166534;font-weight:700;">Zero weaknesses detected! Every curriculum skill was mastered at ≥80%!</li>`;
+    } else {
+      wkEl.innerHTML = `<li>No weak skills flagged yet. Any skill below 80% or requiring 3-attempt answer reveals will be diagnosed here with exact reasons.</li>`;
+    }
+
+    const actEl = document.getElementById("repActionList");
+    if (actionSteps.length > 0) {
+      actionSteps.sort((a, b) => a.pct - b.pct);
+      actEl.innerHTML = actionSteps.map((item, idx) =>
+        `<li><strong>Priority ${idx + 1} — ${esc(item.sk.name)} (${esc(item.sk.unit)}):</strong> ${esc(item.sk.actionPlan)}</li>`
+      ).join("");
+    } else if (diag.completedCards === diag.totalCards) {
+      actEl.innerHTML = `<li><strong>Enrichment Challenge:</strong> Excellent mastery achieved across all target skills! Practice writing your own short paragraph applying the key grammar and vocabulary from ${esc(META.units || "this booklet")}.</li>`;
+    } else {
+      actEl.innerHTML = `<li><strong>Complete Remaining Sections:</strong> Answer the remaining ${diag.totalCards - diag.completedCards} items so the diagnostic engine can generate your prioritized study roadmap.</li>`;
+    }
+
+    syncScormScore(overallPct, diag.completedCards === diag.totalCards);
+  }
+
+  function computeAttemptedAccuracyPct() {
+    let earned = 0, poss = 0;
+    for (const [id, { it }] of itemLookup.entries()) {
+      const st = getItemState(id);
+      if (st.status === "correct" || st.status === "revealed") {
+        let w = 1;
+        if (it.type === "match") w = it.answer.length;
+        else if (it.type === "fill" && Array.isArray(it.answer)) w = it.answer.length;
+        poss += w;
+        if (st.status === "correct") earned += w * (st.attempts === 1 ? 1.0 : (st.attempts === 2 ? 0.75 : 0.5));
+      }
+    }
+    return poss ? Math.round((earned / poss) * 100) : 0;
+  }
+
+  // ===== ONE-QUESTION-PER-SCREEN + UNIFORM CARD SIZE ENGINE =====
+  let reportOpen = false;
+  const ARROW_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>';
+
+  function quizCards() {
+    return Array.from(document.querySelectorAll("#questionsContainer .item-card")).filter(c => !c.dataset.excluded);
+  }
+
+  function fitCard() {
+    const bar = document.querySelector(".topbar")?.offsetHeight || 60;
+    const reserve = window.innerWidth <= 768 ? 215 : 175;
+    const height = Math.max(290, Math.min(500, window.innerHeight - bar - reserve));
+    document.documentElement.style.setProperty("--card-h", height + "px");
+    document.documentElement.style.setProperty("--bar-h", bar + "px");
+  }
+  window.addEventListener("resize", fitCard);
+
+  function applyViewMode() {
+    fitCard();
+    const cards = quizCards();
+    state.stepIdx = Math.max(0, Math.min(cards.length - 1, state.stepIdx || 0));
+    const current = cards[state.stepIdx];
+    const section = current ? current.closest(".q-section") : null;
+    document.querySelectorAll("#questionsContainer .q-section").forEach(s => s.classList.toggle("hidden-by-mode", s !== section));
+    document.querySelectorAll("#questionsContainer .item-card").forEach(c => c.classList.toggle("hidden-by-mode", c !== current));
+    const passage = section && section.querySelector("details.passage-card");
+    if (current) {
+      const extras = [passage, section.querySelector(".wordbank-box")].filter(Boolean);
+      if (extras.length) current.prepend(...extras);
+    }
+    if (passage) {
+      const first = cards.find(c => c.closest(".q-section") === section) === current;
+      passage.open = first && section.dataset.openPassage === "1";
+    }
+    document.body.classList.toggle("report-open", reportOpen);
+    document.body.classList.toggle("past-first", state.stepIdx > 0);
+    document.getElementById("stepperNav").classList.add("active");
+    document.getElementById("stepIndicator").textContent = `${cards.length ? state.stepIdx + 1 : 0} / ${cards.length}`;
+    document.getElementById("prevStepBtn").disabled = (state.stepIdx === 0);
+    const isLast = state.stepIdx === cards.length - 1;
+    document.getElementById("nextStepBtn").innerHTML = `<span>${isLast ? "Finish" : "Next"}</span>${ARROW_SVG}`;
+  }
+
+  function showQuiz() {
+    reportOpen = false;
+    stopAllAudio();
+    applyViewMode();
+    persist();
+    const card = quizCards()[state.stepIdx];
+    if (card) card.scrollTop = 0;
+    const target = state.stepIdx > 0 && card ? card.closest(".q-section") : document.querySelector(".paper-sheet");
+    target?.scrollIntoView({ behavior: "auto", block: "start" });
+  }
+
+  window.backToQuiz = showQuiz;
+
+  window.stepSection = function(delta) {
+    if (state.stepIdx + delta >= quizCards().length) {
+      scrollToReport(true);
+      return;
+    }
+    state.stepIdx = Math.max(0, state.stepIdx + delta);
+    showQuiz();
+  };
+
+  window.scrollToReport = function(announce = false) {
+    updateLiveAnalytics();
+    reportOpen = true;
+    stopAllAudio();
+    applyViewMode();
+    const rep = document.getElementById("diagnosticReportSection");
+    if (rep) rep.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (announce) {
+      playSFX("fanfare");
+      launchConfetti(90);
+      const diag = computeDiagnostics();
+      const pct = diag.maxPoints ? Math.round((diag.earnedPoints / diag.maxPoints) * 100) : 0;
+      if (pct >= 80) {
+        playMotivationalClip("report_mastered", "Congratulations! You achieved overall mastery! Review your personalized English diagnostic report below.");
+      } else {
+        playMotivationalClip("report_developing", "Great effort completing your practice! Check your diagnostic report to see your strengths and the exact skills to focus on next.");
+      }
+    }
+  };
+
+  window.practiceWeakQuestions = function() {
+    const weakIds = [];
+    for (const [id] of itemLookup.entries()) {
+      const st = getItemState(id);
+      if (st.status === "revealed" || (st.status === "correct" && !st.firstTry)) weakIds.push(id);
+    }
+    if (weakIds.length === 0) {
+      showMotivationalToast("ok", "No Weak Questions Recorded Yet!", "Answer questions first—any item needing hints, retries, or reveals can be re-practiced here!", "", "🌟");
+      return;
+    }
+    for (const id of weakIds) {
+      state.items[id] = { attempts: 0, status: "pending", firstTry: false, hintsUsed: 0, userVal: null, wrongLog: [] };
+      rearrangeOrders.delete(id);
+    }
+    state.stepIdx = 0;
+    state.weakFilter = true;
+    persist();
+    renderAllQuestions();
+
+    const weakSet = new Set(weakIds);
+    document.querySelectorAll("#questionsContainer .item-card").forEach(card => {
+      if (!weakSet.has(card.id.replace("card_", ""))) card.dataset.excluded = "1";
+    });
+    reportOpen = false;
+    applyViewMode();
+    document.getElementById("weakFilterBanner").classList.add("active");
+    updateLiveAnalytics();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  window.exitWeakFilter = function() {
+    state.weakFilter = false;
+    state.stepIdx = 0;
+    reportOpen = false;
+    persist();
+    document.getElementById("weakFilterBanner").classList.remove("active");
+    renderAllQuestions();
+    applyViewMode();
+    updateLiveAnalytics();
+  };
+
+  window.printReportOnly = function() {
+    document.querySelectorAll(".q-section").forEach(s => s.classList.add("hide-on-print"));
+    window.print();
+    setTimeout(() => {
+      document.querySelectorAll(".q-section").forEach(s => s.classList.remove("hide-on-print"));
+    }, 800);
+  };
+
+  window.saveStudentInfo = function() {
+    state.student.name = document.getElementById("stName").value;
+    state.student.cls = document.getElementById("stClass").value;
+    state.student.sec = document.getElementById("stSec").value;
+    state.student.date = document.getElementById("stDate").value;
+    persist();
+    updateLiveAnalytics();
+  };
+
+  window.toggleMute = function() {
+    state.muted = !state.muted;
+    if (state.muted) stopAllAudio();
+    document.getElementById("muteBtn").textContent = state.muted ? "🔇 Muted" : "🔊 Sound On";
+    persist();
+  };
+
+  window.resetAllProgress = function() {
+    if (!confirm("Reset all answers and start fresh?")) return;
+    stopAllAudio();
+    state.xp = 0;
+    state.streak = 0;
+    state.items = {};
+    state.weakFilter = false;
+    rearrangeOrders.clear();
+    state.stepIdx = 0;
+    reportOpen = false;
+    persist();
+    document.getElementById("weakFilterBanner").classList.remove("active");
+    renderAllQuestions();
+    applyViewMode();
+    updateLiveAnalytics();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  // ===== GOOGLE AI STUDIO MODAL CONTROLS =====
+  window.openAIModal = function() {
+    document.getElementById("aiVoiceSelect").value = state.aiVoice || "Kore";
+    document.getElementById("aiKeyInput").value = state.aiKey || "";
+    document.getElementById("aiModal").classList.add("open");
+  };
+  window.closeAIModal = function() {
+    document.getElementById("aiModal").classList.remove("open");
+  };
+  window.saveAISettings = function() {
+    state.aiVoice = document.getElementById("aiVoiceSelect").value;
+    state.aiKey = document.getElementById("aiKeyInput").value.trim();
+    document.getElementById("aiVoiceBtn").classList.toggle("ai-active", Boolean(state.aiKey));
+    persist();
+    closeAIModal();
+    showMotivationalToast("ok", "🎙️ Voice Engine Ready", state.aiKey ? ("Connected to Google AI Studio (" + state.aiVoice + ")!") : "Using built-in Studio Neural Voice Engine!", "", "🎙️");
+  };
+  window.testMotivationalVoice = function() {
+    state.aiVoice = document.getElementById("aiVoiceSelect").value;
+    state.aiKey = document.getElementById("aiKeyInput").value.trim();
+    playMotivationalClip("praise_1", "Outstanding work, champion! You nailed it on your very first try!", "Say cheerfully and enthusiastically");
+  };
+
+  // ===== SCORM 1.2 OPTIONAL BRIDGE =====
+  let scormAPI = null;
+  function findSCORM(win) {
+    let tries = 0;
+    while (win && !win.API && win.parent && win.parent !== win && tries < 10) { tries++; win = win.parent; }
+    return win ? win.API : null;
+  }
+  function initScorm() {
+    try {
+      scormAPI = findSCORM(window) || (window.opener ? findSCORM(window.opener) : null);
+      if (scormAPI) scormAPI.LMSInitialize("");
+    } catch (e) {}
+  }
+  function syncScormScore(scorePct, isComplete) {
+    if (!scormAPI) return;
+    try {
+      scormAPI.LMSSetValue("cmi.core.score.min", "0");
+      scormAPI.LMSSetValue("cmi.core.score.max", "100");
+      scormAPI.LMSSetValue("cmi.core.score.raw", String(scorePct));
+      scormAPI.LMSSetValue("cmi.core.lesson_status", isComplete ? (scorePct >= 80 ? "passed" : "completed") : "incomplete");
+      scormAPI.LMSCommit("");
+    } catch (e) {}
+  }
+
+  // ===== BOOTSTRAP APPLICATION =====
+  function init() {
+    const logoUrl = imgSrc("logo.png");
+    document.getElementById("topLogoImg").src = logoUrl;
+    document.getElementById("mainLogoImg").src = logoUrl;
+    document.getElementById("repLogoImg").src = logoUrl;
+
+    // Populate dynamic institutional metadata from BANK_DATA.meta
+    if (META.school) document.getElementById("hdrSchool").textContent = META.school;
+    if (META.subject || META.exam_title) {
+      document.getElementById("hdrTitle").textContent = [META.subject, META.exam_title].filter(Boolean).join(" — ");
+    }
+    const metaParts = [META.grade, META.book, META.units, META.term].filter(Boolean);
+    document.getElementById("hdrMeta").textContent = metaParts.join(" · ");
+    document.getElementById("repSchoolTitle").textContent = (META.reportSchool || META.school || "AJYAL AL-MAWAHEB PRIVATE SCHOOLS").toUpperCase();
+    document.getElementById("repHeroSub").textContent =
+      `Diagnostic Mastery & Learning Analytics Report · ${[META.grade, META.book, META.units].filter(Boolean).join(" · ")}`;
+    document.getElementById("roadmapBanner").textContent =
+      `${[META.book, META.units].filter(Boolean).join(" — ")} — Live Learning & Skills Mastery Roadmap`;
+    const skillCount = (BANK_DATA.skills || []).length;
+    document.getElementById("roadmapNote").textContent =
+      `Automatically updates in real time as you complete each question across the ${skillCount} curriculum skills.`;
+
+    document.getElementById("stName").value = state.student.name || "";
+    document.getElementById("stClass").value = state.student.cls || META.grade || "";
+    document.getElementById("stSec").value = state.student.sec || "";
+    document.getElementById("stDate").value = state.student.date || new Date().toISOString().slice(0, 10);
+    document.getElementById("muteBtn").textContent = state.muted ? "🔇 Muted" : "🔊 Sound On";
+    document.getElementById("aiVoiceBtn").classList.toggle("ai-active", Boolean(state.aiKey));
+
+    initScorm();
+    renderAllQuestions();
+    applyViewMode();
+    updateLiveAnalytics();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+
+  // ===== 3D VOCABULARY GLOSSARY MODAL =====
+  window.openVocabModal = function(unitFilter = 1) {
+    renderVocabModal(unitFilter);
+    document.getElementById("vocabModal")?.classList.add("open");
+  };
+  window.closeVocabModal = function() {
+    document.getElementById("vocabModal")?.classList.remove("open");
+  };
+  window.renderVocabModal = function(unitFilter = 1) {
+    const list = (BANK_DATA.vocabList || []).filter(v => !unitFilter || v.unit === unitFilter);
+    [1, 2, 0].forEach(u => document.getElementById("vtab_" + u)?.classList.toggle("active", u === unitFilter));
+    const grid = document.getElementById("vocabGrid");
+    if (!grid) return;
+    grid.innerHTML = list.map(v => {
+      const spoken = `${v.word}. ${v.meaning}`;
+      const safeSpoken = spoken.replace(/'/g, "\\'");
+      return `<div class="vocab-card">
+        <img src="${imgSrc(v.image)}" alt="${esc(v.word)}" loading="lazy">
+        <div class="vocab-word-row">
+          <span class="vocab-word-name">${esc(v.word)}</span>
+          <span class="vocab-form-pill">${esc(v.form)}</span>
+        </div>
+        <div class="vocab-pron">${esc(v.pron)}</div>
+        <div class="vocab-meaning">${esc(v.meaning)}</div>
+        <button type="button" class="vocab-listen-mini" onclick="playQuestionAudio('${esc(v.audioId)}', '${safeSpoken}', this)">🔊 Listen</button>
+      </div>`;
+    }).join("");
+  };
+
+})();
+</script>
+
+<!-- 3D Illustrated Vocabulary Glossary Modal (All 48 Words) -->
+<div id="vocabModal" class="vocab-modal-backdrop" role="dialog" aria-modal="true" aria-label="3D Illustrated Vocabulary Bank" onclick="if(event.target===this)closeVocabModal()">
+  <div class="vocab-modal-box">
+    <div class="vocab-modal-head">
+      <div class="vocab-modal-title">📚 Units 1 &amp; 2 — 3D Illustrated Vocabulary Bank (48 Words)</div>
+      <button type="button" class="tb-btn" onclick="closeVocabModal()">✕ Close</button>
+    </div>
+    <div class="vocab-tabs">
+      <button type="button" class="vocab-tab-btn active" id="vtab_1" onclick="renderVocabModal(1)">Unit 1: Personal Interests (24)</button>
+      <button type="button" class="vocab-tab-btn" id="vtab_2" onclick="renderVocabModal(2)">Unit 2: House Designs (24)</button>
+      <button type="button" class="vocab-tab-btn" id="vtab_0" onclick="renderVocabModal(0)">All 48 Words</button>
+    </div>
+    <div id="vocabGrid" class="vocab-grid"></div>
+  </div>
+</div>
+
+</body>
+</html>
